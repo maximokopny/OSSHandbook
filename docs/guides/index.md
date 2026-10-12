@@ -27,6 +27,7 @@ The guides are grouped by the **IT role** they serve (see [IT Roles](../roles/in
 - [Docker Host with Traefik](docker-host-traefik.md) — containerized services behind a reverse proxy with automatic TLS.
 - [Git Server with Gitea](git-server-gitea.md) — self-hosted Git hosting with CI basics.
 - [Monitoring and Logging](monitoring-logging.md) — Zabbix and Grafana for metrics, Loki for centralized logs (also relevant to SREs).
+- [Database Migration to PostgreSQL](database-migration-postgresql.md) — move a production DB from Oracle/MSSQL/MySQL to PostgreSQL with minimal downtime (also relevant to DBAs and SREs).
 
 ### For SecOps and Security
 
