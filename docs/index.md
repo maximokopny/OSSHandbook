@@ -24,6 +24,7 @@ Browse the sidebar or the table of contents below. Pick the domain that matches 
 - [People](foundations/people/index.md)
 - [IT Roles](roles/index.md)
 - [Learning Paths](learning-paths/index.md)
+- [Glossary](glossary/index.md)
 
 ## 2. Operating Systems
 - [Linux](operating-systems/linux/index.md)
