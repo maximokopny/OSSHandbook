@@ -59,7 +59,7 @@ bundle install
 bundle exec jekyll serve --source docs --destination docs/_site --config docs/_config.yml,docs/_config_local.yml
 ```
 
-Then open `http://localhost:4000/OSS-Handbook/` (or the address shown in the terminal).
+Then open `http://localhost:4000/OSSHandbook/` (or the address shown in the terminal).
 
 ## License
 

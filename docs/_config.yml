@@ -4,14 +4,14 @@ title: OSS Handbook
 description: An open-source encyclopedia of open technologies for systems administrators and DevOps engineers.
 
 url: "https://purposefulmeerkat943.github.io"
-baseurl: "/OSS-Handbook"
+baseurl: "/OSSHandbook"
 
 permalink: pretty
 color_scheme: light
 
 aux_links:
   "OSS Handbook on GitHub":
-    - "https://github.com/maximokopny/OSS-Handbook"
+    - "https://github.com/maximokopny/OSSHandbook"
 
 nav_sort: case_insensitive
 back_to_top: true

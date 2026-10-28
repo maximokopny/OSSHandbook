@@ -1,6 +1,6 @@
 **OSS Handbook — открытая энциклопедия открытых технологий для сисадминов и DevOps**
 
-Вышла и постоянно пополняется [OSS Handbook](https://maximokopny.github.io/OSS-Handbook/) — свободная энциклопедия-справочник, посвящённая инструментам и практикам системного администрирования, DevOps и смежных областей. Проект целиком на английском, распространяется как открытое ПО, исходники лежат на GitHub и принимают вклад сообщества.
+Вышла и постоянно пополняется [OSS Handbook](https://maximokopny.github.io/OSSHandbook/) — свободная энциклопедия-справочник, посвящённая инструментам и практикам системного администрирования, DevOps и смежных областей. Проект целиком на английском, распространяется как открытое ПО, исходники лежат на GitHub и принимают вклад сообщества.
 
 **Что внутри**
 
@@ -19,8 +19,8 @@
 
 **Ссылки**
 
-- Живой сайт: https://maximokopny.github.io/OSS-Handbook/
-- Репозиторий: https://github.com/maximokopny/OSS-Handbook
-- Дашборд вклада: https://github.com/maximokopny/OSS-Handbook/graphs/contributors
+- Живой сайт: https://maximokopny.github.io/OSSHandbook/
+- Репозиторий: https://github.com/maximokopny/OSSHandbook
+- Дашборд вклада: https://github.com/maximokopny/OSSHandbook/graphs/contributors
 
 Приглашаются все желающие: дополнять описания, исправлять ошибки, добавлять гайды и рецепты — через issue или pull request. Проект живёт в режиме постоянного развития, ближайшие планы — расширение глоссария и новые практические руководства.
