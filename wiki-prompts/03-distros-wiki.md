@@ -12,7 +12,7 @@
 
 Поддерживаемые DE: Xfce, Cinnamon, Deepin, LXQt, MATE, KDE Plasma, Budgie, UKUI, Trinity TDE, Lumina, EDE, CuteFish, Maui Shell, COSMIC, PaperDE, SonicDE, Liri, Phosh, Plasma Mobile, Glacier, JingOS, Lomiri, Enlightenment, Pantheon.
 
-Текущее состояние: проект в early development, ISO ещё не публиковались. Репозиторий: https://github.com/ObservantJaguar/Zelirion
+Текущее состояние: проект в early development, ISO ещё не публиковались. Репозиторий: https://github.com/PurposefulMeerkat943/Zelirion
 
 ## Какую wiki надо построить
 

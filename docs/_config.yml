@@ -1,17 +1,17 @@
 remote_theme: just-the-docs/just-the-docs@v0.8.2
 
-title: CoreStratum
+title: OSS Wiki
 description: An open-source encyclopedia of open technologies for systems administrators and DevOps engineers.
 
-url: "https://observantjaguar.github.io"
-baseurl: "/CoreStratum"
+url: "https://purposefulmeerkat943.github.io"
+baseurl: "/OSS-Wiki"
 
 permalink: pretty
 color_scheme: light
 
 aux_links:
-  "CoreStratum on GitHub":
-    - "https://github.com/ObservantJaguar/CoreStratum"
+  "OSS Wiki on GitHub":
+    - "https://github.com/PurposefulMeerkat943/OSS-Wiki"
 
 nav_sort: case_insensitive
 back_to_top: true

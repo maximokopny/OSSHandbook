@@ -1,13 +1,13 @@
 ---
-title: CoreStratum
+title: OSS Wiki
 layout: home
 nav_order: 1
 permalink: /
 ---
 
-# CoreStratum
+# OSS Wiki
 
-**CoreStratum** is an open-source encyclopedia of open technologies — a curated reference for **system administrators**, **DevOps engineers** and other IT professionals. Every tool has its own page with an overview, links to official documentation and setup guides.
+**OSS Wiki** is an open-source encyclopedia of open technologies — a curated reference for **system administrators**, **DevOps engineers** and other IT professionals. Every tool has its own page with an overview, links to official documentation and setup guides.
 
 ## How to use
 
