@@ -1,17 +1,17 @@
 remote_theme: just-the-docs/just-the-docs@v0.8.2
 
-title: OSS Wiki
+title: OSS Handbook
 description: An open-source encyclopedia of open technologies for systems administrators and DevOps engineers.
 
 url: "https://purposefulmeerkat943.github.io"
-baseurl: "/OSS-Wiki"
+baseurl: "/OSS-Handbook"
 
 permalink: pretty
 color_scheme: light
 
 aux_links:
-  "OSS Wiki on GitHub":
-    - "https://github.com/PurposefulMeerkat943/OSS-Wiki"
+  "OSS Handbook on GitHub":
+    - "https://github.com/maximokopny/OSS-Handbook"
 
 nav_sort: case_insensitive
 back_to_top: true

@@ -1,6 +1,6 @@
-# OSS Wiki
+# OSS Handbook
 
-**OSS Wiki** is an open-source encyclopedia of open technologies — a curated reference for system administrators, DevOps engineers and other IT professionals.
+**OSS Handbook** is an open-source encyclopedia of open technologies — a curated reference for system administrators, DevOps engineers and other IT professionals.
 
 The wiki is organized into three sections: **Theory** (foundations and knowledge), **Tools** (the software encyclopedia), and **Practice** (step-by-step guides for building self-hosted solutions).
 
@@ -59,7 +59,7 @@ bundle install
 bundle exec jekyll serve --source docs --destination docs/_site --config docs/_config.yml,docs/_config_local.yml
 ```
 
-Then open `http://localhost:4000/OSS-Wiki/` (or the address shown in the terminal).
+Then open `http://localhost:4000/OSS-Handbook/` (or the address shown in the terminal).
 
 ## License
 
