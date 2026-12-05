@@ -13,14 +13,14 @@ Each competency has a stable ID so that role profiles, tracks and exercises can 
 
 | ID | Competency | Status |
 |---|---|---|
-| SEC-01 | Authentication and accounts | planned |
+| [SEC-01](authentication.md) | Authentication and accounts | **published** |
 | [SEC-02](secret-management.md) | Secrets and credentials management | **published** |
-| SEC-03 | Least privilege and separation of duties | planned |
-| SEC-04 | Patch and vulnerability lifecycle | planned |
-| SEC-05 | Backup and verified restore | planned |
-| SEC-06 | Encryption in transit and at rest | planned |
-| SEC-07 | Auditing and activity logging | planned |
-| SEC-08 | Remote administrative access | planned |
+| [SEC-03](least-privilege.md) | Least privilege and separation of duties | **published** |
+| [SEC-04](patch-management.md) | Patch and vulnerability lifecycle | **published** |
+| [SEC-05](backup-restore.md) | Backup and verified restore | **published** |
+| [SEC-06](encryption.md) | Encryption in transit and at rest | **published** |
+| [SEC-07](auditing.md) | Auditing and activity logging | **published** |
+| [SEC-08](remote-access.md) | Remote administrative access | **published** |
 | SEC-09 | Data classification and retention | planned |
 | SEC-10 | Incident detection and escalation | planned |
 | NET-01 | Networking fundamentals for operators | planned |
