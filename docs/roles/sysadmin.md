@@ -7,6 +7,27 @@ parent: IT Roles
 
 The System Administrator keeps the infrastructure running day to day. In a small organization this role is famously broad: the same person covers servers, network basics, backups, mail, user accounts, and often hardware, surveillance and access badges. This page maps the role into its job duties, responsibility domains and the concrete technologies that belong to each one.
 
+A profile has two layers: the **core**, which is mandatory for everyone with production access, and the **role-specific** scope described below.
+
+## Core requirements (mandatory)
+
+All twelve profiles apply to this role; see [Core Competencies](../career/core/index.md) for the full requirements.
+
+| ID | Competency | Why it matters here |
+|---|---|---|
+| [SEC-01](../career/core/authentication.md) | Authentication and accounts | User accounts, directory, access badges |
+| [SEC-02](../career/core/secret-management.md) | Secrets and credentials | Administrative passwords, service accounts |
+| [SEC-03](../career/core/least-privilege.md) | Least privilege | `sudo` policy, per-service accounts |
+| [SEC-04](../career/core/patch-management.md) | Patch and vulnerability lifecycle | OS and service updates |
+| [SEC-05](../career/core/backup-restore.md) | Backup and verified restore | The role's central duty |
+| [SEC-06](../career/core/encryption.md) | Encryption in transit and at rest | TLS, disk encryption, backups |
+| [SEC-07](../career/core/auditing.md) | Auditing and activity logging | Evidence of administrative actions |
+| [SEC-08](../career/core/remote-access.md) | Remote administrative access | SSH, VPN, bastion |
+| [SEC-09](../career/core/data-classification.md) | Data classification and retention | What is stored, backed up and for how long |
+| [SEC-10](../career/core/incident-response.md) | Incident detection and escalation | The 03:00 failure |
+| [NET-01](../career/core/networking.md) | Networking fundamentals | DNS, DHCP, firewalls, diagnosis |
+| [DOC-01](../career/core/documentation.md) | Documentation and runbooks | Every service has a procedure |
+
 ## Job duties
 
 1. Maintain servers and workstations: OS install, updates, user accounts.
@@ -92,3 +113,4 @@ The System Administrator keeps the infrastructure running day to day. In a small
 - [DevOps Engineer](devops.md)
 - [SRE](sre.md)
 - [IT Support / Helpdesk](it-support.md)
+- [Core Competencies](../career/core/index.md)

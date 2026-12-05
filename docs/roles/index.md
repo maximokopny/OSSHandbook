@@ -16,6 +16,8 @@ Each profile covers:
 - **Typical stack** — the tools that recur across real job postings.
 - **Adjacent roles and career path** — how the role borders on others and where it leads.
 
+> **Note:** every profile in this section assumes the [Core Competencies](../career/core/index.md). The core is mandatory for every role and is not repeated in the profiles; each profile lists only what is specific to the role.
+
 ## Roles
 
 - [System Administrator](sysadmin.md)
