@@ -44,7 +44,7 @@ For a mixed SMB fleet (Windows + Linux + network devices), **Zabbix** is the low
 
 ## Prerequisites
 
-- A monitoring server (small VM, 2�“4 GB RAM)
+- A monitoring server (small VM, 2–4 GB RAM)
 - The [Docker Host with Traefik](docker-host-traefik.md) foundation layer (optional but recommended for Grafana/Loki)
 - Targets to monitor: Linux servers, Windows servers, network devices (SNMP)
 - Notification channels: SMTP (see [Mail Server](mail-server.md)) or a Telegram bot
@@ -96,7 +96,7 @@ sudo systemctl enable --now zabbix-agent
 
 **Windows:** download the Zabbix agent MSI and install with `SERVER=<ip>`.
 
-- [ ] Add hosts in the Zabbix web UI under **Data collection �� ’ Hosts**
+- [ ] Add hosts in the Zabbix web UI under **Data collection → Hosts**
 - [ ] Link the template (e.g. "Linux by Zabbix agent", "Windows by Zabbix agent")
 - [ ] Verify green availability and metrics within ~1 minute
 

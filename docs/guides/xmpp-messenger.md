@@ -174,7 +174,7 @@ services:
       - "49152-65535:49152-65535/udp"
 ```
 
-- [ ] Open UDP 3478 and 49152�“65535 on the firewall
+- [ ] Open UDP 3478 and 49152–65535 on the firewall
 - [ ] In clients, configure the STUN/TURN server (`turn:turn.example.com:3478?transport=udp`) with the shared secret or long-term credentials
 - [ ] Test a call between two devices on different networks
 
