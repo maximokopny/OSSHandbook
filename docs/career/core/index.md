@@ -21,10 +21,10 @@ Each competency has a stable ID so that role profiles, tracks and exercises can 
 | [SEC-06](encryption.md) | Encryption in transit and at rest | **published** |
 | [SEC-07](auditing.md) | Auditing and activity logging | **published** |
 | [SEC-08](remote-access.md) | Remote administrative access | **published** |
-| SEC-09 | Data classification and retention | planned |
-| SEC-10 | Incident detection and escalation | planned |
-| NET-01 | Networking fundamentals for operators | planned |
-| DOC-01 | Documentation and runbooks | planned |
+| [SEC-09](data-classification.md) | Data classification and retention | **published** |
+| [SEC-10](incident-response.md) | Incident detection and escalation | **published** |
+| [NET-01](networking.md) | Networking fundamentals for operators | **published** |
+| [DOC-01](documentation.md) | Documentation and runbooks | **published** |
 
 ## Why a shared core
 
