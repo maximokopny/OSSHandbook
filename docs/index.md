@@ -22,8 +22,7 @@ Browse the sidebar or the table of contents below. Pick the domain that matches 
 - [History](foundations/history/index.md)
 - [Learning](foundations/learning/index.md)
 - [People](foundations/people/index.md)
-- [IT Roles](roles/index.md)
-- [Learning Paths](learning-paths/index.md)
+- [Career and Core Competencies](career/index.md)
 - [Glossary](glossary/index.md)
 
 ## 2. Operating Systems

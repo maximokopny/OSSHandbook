@@ -28,5 +28,6 @@ The point of evidence is that it settles disputes: the question is not whether a
 
 ## Status
 
-- [Core Competencies](core/index.md) — in progress, starting with [SEC-02 · Secrets and Credentials](core/secret-management.md).
-- Role profiles currently live under [IT Roles](../roles/index.md) and will be migrated here and rewritten against core competency IDs.
+- [Core Competencies](core/index.md) — all twelve profiles are published: SEC-01 to SEC-10, NET-01 and DOC-01.
+- [IT Roles](../roles/index.md) — seventeen role profiles by domain, being rewritten against competency IDs.
+- [Learning Paths](../learning-paths/index.md) — eight paths from junior to senior.

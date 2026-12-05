@@ -1,6 +1,6 @@
 ---
 title: Learning Paths
-parent: Theory
+parent: Career
 nav_order: 3
 has_children: true
 ---

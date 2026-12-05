@@ -1,6 +1,6 @@
 ---
 title: IT Roles
-parent: Theory
+parent: Career
 nav_order: 2
 has_children: true
 ---
