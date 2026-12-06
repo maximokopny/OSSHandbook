@@ -1,6 +1,10 @@
 ---
 title: Python
 parent: Programming Languages
+license: PSF-2.0
+status: active
+repo: https://github.com/python/cpython
+last_verified: 2026-12-06
 ---
 
 # Python
@@ -8,6 +12,10 @@ parent: Programming Languages
 Python is a general-purpose, high-level programming language known for its readability and a vast ecosystem of libraries. It is widely used for automation, scripting, configuration management, data analysis and building CLI tools for infrastructure.
 
 Many DevOps and administration tools expose Python APIs, and playbooks or automation scripts are commonly written in it.
+
+## Licence
+
+PSF-2.0 — OSI-approved. Verified from the upstream repository on 2026-12-06. The Python Software Foundation License is OSI-approved and permissive.
 
 ## Resources
 
