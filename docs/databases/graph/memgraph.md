@@ -1,6 +1,10 @@
 ---
 title: Memgraph
 parent: Graph
+license: BUSL-1.1
+status: source-available
+repo: https://github.com/memgraph/memgraph
+last_verified: 2026-12-06
 ---
 
 # Memgraph
@@ -17,6 +21,10 @@ Memgraph is an open-source, in-memory graph database built for real-time analyti
 ## Notes for administrators
 
 Because data is held in memory, size the cluster memory to the working data set and configure persistence and replication for durability.
+
+## Licence
+
+BUSL-1.1 — source-available, not OSI-approved. Production use is restricted; check the Additional Use Grant before offering the database as a service. Verified from the upstream LICENSE file on 2026-12-06.
 
 ## Resources
 
