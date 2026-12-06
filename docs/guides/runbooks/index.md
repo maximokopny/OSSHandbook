@@ -22,3 +22,5 @@ Each runbook follows the same shape:
 ## Available runbooks
 
 - [Expired TLS certificate](expired-certificates.md)
+- [DNS resolution failures](dns-failures.md)
+- [Disk full](disk-full.md)
