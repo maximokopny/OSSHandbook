@@ -11,128 +11,61 @@ permalink: /
 
 ## How to use
 
-Browse the sidebar or the table of contents below. Pick the domain that matches your task, open the category, then read the page for a specific tool.
+The handbook follows the path a specialist actually takes: choose a role, learn the concepts behind it, practise on real tasks, then look up the tool that does the job. The sidebar keeps the same order.
 
----
+## Career — who you are and what is expected
 
-## 1. Foundations
-- [Open Protocols](foundations/protocols/index.md)
-- [Open Standards](foundations/standards/index.md)
-- [Licensing](foundations/licenses/index.md)
-- [History](foundations/history/index.md)
-- [Learning](foundations/learning/index.md)
-- [People](foundations/people/index.md)
-- [Career and Core Competencies](career/index.md)
-- [Glossary](glossary/index.md)
+[Career](career/index.md) turns "become a specialist" into a sequence of verifiable steps. It rests on three layers:
 
-## 2. Operating Systems
-- [Linux](operating-systems/linux/index.md)
-- [BSD](operating-systems/bsd/index.md)
-- [illumos](operating-systems/illumos/index.md)
-- [RTOS](operating-systems/rtos/index.md)
+- [Core Competencies](career/core/index.md) — twelve requirements that apply to anyone with production access, whatever the job title.
+- [IT Roles](roles/index.md) — seventeen profiles that state what a role must know and be able to do.
+- [Learning Paths](learning-paths/index.md) and [Tracks](career/tracks/index.md) — the order in which to close the gaps.
 
-## 3. Virtualization and Compute
-- [Hypervisors](virtualization/hypervisors/index.md)
-- [Hosted Virtualization](virtualization/hosted/index.md)
-- [Isolation Mechanisms](virtualization/isolation/index.md)
-- [Cloud Virtualization](virtualization/cloud-virtualization/index.md)
+## Theory — the concepts behind the tools
 
-## 4. Containers and Runtimes
-- [Container Engines](containers/container-engines/index.md)
-- [Container Runtimes](containers/container-runtimes/index.md)
-- [Image Builders](containers/image-builders/index.md)
-- [System Containers](containers/system-containers/index.md)
+[Theory](sections/theory/index.md) is the part that does not expire with the next release: [open protocols](foundations/protocols/index.md), [open standards](foundations/standards/index.md), [licensing](foundations/licenses/index.md), [history](foundations/history/index.md), [learning](foundations/learning/index.md) and [people](foundations/people/index.md), plus the [Glossary](glossary/index.md).
 
-## 5. Cluster Orchestration
-- [Cluster Schedulers](orchestration/schedulers/index.md)
-- [GitOps and Delivery](orchestration/gitops/index.md)
-- [Cluster Package Management](orchestration/package-management/index.md)
-- [Cluster Operators](orchestration/operators/index.md)
-- [Service Mesh](orchestration/service-mesh/index.md)
-- [Distributed Coordination](orchestration/coordination/index.md)
+## Practice — tasks, not reading lists
 
-## 6. Networking
-- [Network Analysis and Diagnostics](networking/diagnostics/index.md)
-- [Routing](networking/routing/index.md)
-- [Switching](networking/switching/index.md)
-- [DNS](networking/dns/index.md)
-- [DHCP](networking/dhcp/index.md)
-- [Firewalls](networking/firewalls/index.md)
-- [Intrusion Prevention](networking/intrusion-prevention/index.md)
-- [VPN](networking/vpn/index.md)
-- [Load Balancing](networking/load-balancing/index.md)
+[Practice](sections/practice/index.md) is organised by what you are doing at the moment:
 
-## 7. Security
-- [Web Application Firewall](security/waf/index.md)
-- [Penetration Testing](security/pentest/index.md)
-- [Forensics](security/forensics/index.md)
-- [Cryptography](security/cryptography/index.md)
-- [Directory Services](security/directory-services/index.md)
-- [Authentication and SSO](security/authentication/index.md)
-- [Hardening and MAC](security/hardening/index.md)
-- [Security Monitoring and Detection](security/monitoring/index.md)
+- [Guides](guides/index.md) — recipes and end-to-end setups that leave a working system behind.
+- [Runbooks](guides/runbooks/index.md) — what to do when something is already broken.
+- [Decisions](guides/decisions/index.md) — how to choose between tools when more than one will work.
 
-## 8. Storage
-- [Block Storage](storage/block/index.md)
-- [Object Storage](storage/object/index.md)
-- [Distributed Storage](storage/distributed/index.md)
-- [Network Filesystems](storage/network-filesystems/index.md)
-- [Backup and Disaster Recovery](storage/backup/index.md)
-- [RAID](storage/raid/index.md)
+## Tools — the software catalogue
 
-## 9. Databases
-- [Relational](databases/relational/index.md)
-- [NoSQL](databases/nosql/index.md)
-- [Time-Series](databases/time-series/index.md)
-- [Graph](databases/graph/index.md)
-- [Embedded](databases/embedded/index.md)
+[Tools](sections/tools/index.md) holds 346 pages of free and open-source software, in fourteen domains grouped into five areas.
 
-## 10. Development
-- [Build Systems and Compilers](development/build-systems/index.md)
-- [Debugging and Profiling](development/debugging/index.md)
-- [Reverse Engineering](development/reverse-engineering/index.md)
-- [Testing](development/testing/index.md)
-- [Documentation](development/documentation/index.md)
-- [Analysis](development/analysis/index.md)
-- [Editors and Workspace](development/workspace/index.md)
-- [Version Control](development/version-control/index.md)
-- [Programming Languages](development/programming-languages/index.md)
+### Platform
 
-## 11. Communications
-- [Web Servers and Proxies](communications/web/index.md)
-- [Email Infrastructure](communications/email/index.md)
-- [IP Telephony](communications/voip/index.md)
-- [Decentralized Messaging](communications/messaging/index.md)
-- [Federated Social Networks](communications/fediverse/index.md)
-- [Self-Hosted Hubs](communications/hubs/index.md)
+- [Operating Systems](operating-systems/index.md)
+- [Virtualization and Compute](virtualization/index.md)
+- [Containers and Runtimes](containers/index.md)
+- [Cluster Orchestration](orchestration/index.md)
 
-## 12. Observability and Monitoring
-- [Monitoring and Metrics](observability/monitoring/index.md)
-- [Centralized Logging](observability/logging/index.md)
-- [Visualization and Alerting](observability/alerting/index.md)
+### Infrastructure
 
-## 13. Infrastructure Automation
-- [Infrastructure as Code](automation/iac/index.md)
-- [Configuration Management](automation/configuration-management/index.md)
-- [Provisioning](automation/provisioning/index.md)
-- [State Management](automation/state-management/index.md)
-- [Secrets Management](automation/secrets-management/index.md)
+- [Networking](networking/index.md)
+- [Security](security/index.md)
+- [Storage](storage/index.md)
 
-## 14. Engineering and Business Systems
-- [CAD — Engineering Design](engineering/cad/index.md)
-- [EDA — Electronics Design](engineering/eda/index.md)
-- [ERP — Enterprise Resource Planning](engineering/erp/index.md)
-- [CRM — Customer Relationship Management](engineering/crm/index.md)
-- [SCM/POS — Supply Chain and Commerce](engineering/scm/index.md)
-- [SAM — Asset and Resource Monitoring](engineering/sam/index.md)
-- [BI/GIS — Business Intelligence and GIS](engineering/bi-gis/index.md)
-- [CAE/CAM — Engineering Analysis and Manufacturing](engineering/cae-cam/index.md)
-- [EAM/ITAM — Asset and IT Management](engineering/eam/index.md)
-- [ECM/EDMS — Content and Document Management](engineering/ecm-edms/index.md)
-- [PMS — Project Management and Bug Tracking](engineering/pms/index.md)
-- [SRM — Collaboration and Supply Management](engineering/srm/index.md)
+### Data
 
-## 15. Message Brokers
-- [RabbitMQ](message-brokers/rabbitmq.md)
-- [Apache Kafka](message-brokers/kafka.md)
-- [NATS](message-brokers/nats.md)
+- [Databases](databases/index.md)
+- [Message Brokers](message-brokers/index.md)
+
+### Build and Operate
+
+- [Development](development/index.md)
+- [Observability and Monitoring](observability/index.md)
+- [Infrastructure Automation](automation/index.md)
+
+### Business
+
+- [Communications](communications/index.md)
+- [Engineering and Business Systems](engineering/index.md)
+
+## About the handbook
+
+Editorial rules, page standards and the state of the licence audit are kept out of the way: [Sources and Licensing](reference/sources.md), [Page Standards](reference/page-standards.md), [Licence Backlog](reference/licence-backlog.md), [Coverage](reference/coverage.md).
