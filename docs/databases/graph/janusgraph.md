@@ -1,6 +1,10 @@
 ---
 title: JanusGraph
 parent: Graph
+license: Apache-2.0
+status: active
+repo: https://github.com/JanusGraph/janusgraph
+last_verified: 2026-12-06
 ---
 
 # JanusGraph
@@ -17,6 +21,10 @@ JanusGraph is a scalable, distributed graph database optimized for storing and q
 ## Notes for administrators
 
 JanusGraph depends on external storage and index backends, so design the backend topology and capacity planning for the expected data size and query patterns.
+
+## Licence
+
+Apache-2.0 — OSI-approved. Verified from the upstream repository on 2026-12-06.
 
 ## Resources
 

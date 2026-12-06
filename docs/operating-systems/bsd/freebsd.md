@@ -1,6 +1,10 @@
 ---
 title: FreeBSD
 parent: BSD
+license: BSD-2-Clause
+status: active
+repo: https://github.com/freebsd/freebsd-src
+last_verified: 2026-12-06
 ---
 
 # FreeBSD
@@ -14,6 +18,10 @@ For administrators running storage, network or virtualisation workloads, FreeBSD
 - Provides ZFS, jails for OS-level isolation and bhyve for hardware virtualisation.
 - The FreeBSD Handbook is widely regarded as one of the best structured operating-system references.
 - Includes the PF and IPFW firewalls for packet filtering.
+
+## Licence
+
+BSD-2-Clause — OSI-approved. Verified from the upstream repository on 2026-12-06.
 
 ## Resources
 

@@ -1,6 +1,10 @@
 ---
 title: Apache AGE
 parent: Graph
+license: Apache-2.0
+status: active
+repo: https://github.com/apache/age
+last_verified: 2026-12-06
 ---
 
 # Apache AGE
@@ -17,6 +21,10 @@ Apache AGE (A Graph Extension) is a PostgreSQL extension that provides graph dat
 ## Notes for administrators
 
 Because Apache AGE runs inside PostgreSQL, no separate graph database needs to be operated; blending relational and graph workloads in one instance simplifies infrastructure but shares the same compute and storage resources.
+
+## Licence
+
+Apache-2.0 — OSI-approved. Verified from the upstream repository on 2026-12-06.
 
 ## Resources
 

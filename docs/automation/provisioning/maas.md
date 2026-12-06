@@ -1,6 +1,10 @@
 ---
 title: MAAS
 parent: Provisioning
+license: AGPL-3.0
+status: active
+repo: https://github.com/canonical/maas
+last_verified: 2026-12-06
 ---
 
 # MAAS
@@ -14,6 +18,10 @@ MAAS (Metal as a Service) is an open-source tool from Canonical that enables the
 - Network-based booting with DHCP, DNS, and PXE management
 - Integration with Juju, Ansible, and other automation tools
 - Web UI and comprehensive REST API
+
+## Licence
+
+AGPL-3.0 — OSI-approved. Verified from the upstream repository on 2026-12-06.
 
 ## Resources
 

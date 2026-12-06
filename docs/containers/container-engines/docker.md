@@ -1,6 +1,10 @@
 ---
 title: Docker
 parent: Container Engines
+license: Apache-2.0
+status: active
+repo: https://github.com/moby/moby
+last_verified: 2026-12-06
 ---
 
 # Docker
@@ -21,6 +25,10 @@ Docker is the de-facto standard tool for automating the deployment and managemen
 - Supports Linux, Windows and macOS environments.
 - Containers share the host kernel; isolation is provided by Linux namespaces and cgroups.
 - Used as the basis for many CI/CD pipelines and local development setups.
+
+## Licence
+
+Apache-2.0 — OSI-approved. Verified from the upstream repository on 2026-12-06.
 
 ## Resources
 

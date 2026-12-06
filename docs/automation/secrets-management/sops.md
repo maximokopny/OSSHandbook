@@ -1,6 +1,10 @@
 ---
 title: SOPS
 parent: Secrets Management
+license: MPL-2.0
+status: active
+repo: https://github.com/getsops/sops
+last_verified: 2026-12-06
 ---
 
 # SOPS
@@ -14,6 +18,10 @@ SOPS (Secrets OPerationS) is a command-line tool for encrypting the values of co
 - Easy integration with Git workflows and CI/CD pipelines
 - Binary file support via binary keys
 - Local key caching and command-line oriented operation
+
+## Licence
+
+MPL-2.0 — OSI-approved. Verified from the upstream repository on 2026-12-06.
 
 ## Resources
 

@@ -1,6 +1,10 @@
 ---
 title: External Secrets Operator
 parent: Secrets Management
+license: Apache-2.0
+status: active
+repo: https://github.com/external-secrets/external-secrets
+last_verified: 2026-12-06
 ---
 
 # External Secrets Operator
@@ -17,6 +21,10 @@ External Secrets Operator is a Kubernetes operator that synchronizes secrets fro
 ## Notes for administrators
 
 Access and permission for the external provider is configured per ExternalSecret cluster resource; ensure the operator's provider credentials are scoped to the minimum required permissions.
+
+## Licence
+
+Apache-2.0 — OSI-approved. Verified from the upstream repository on 2026-12-06.
 
 ## Resources
 

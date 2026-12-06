@@ -1,6 +1,10 @@
 ---
 title: ArangoDB
 parent: Graph
+license: BUSL-1.1
+status: source-available
+repo: https://github.com/arangodb/arangodb
+last_verified: 2026-12-06
 ---
 
 # ArangoDB
@@ -17,6 +21,10 @@ ArangoDB is a multi-model database that combines document, graph, and key-value 
 ## Notes for administrators
 
 Deployment options include a single server, an actively replicated cluster, and a fully distributed cluster; choose based on consistency and availability requirements.
+
+## Licence
+
+BUSL-1.1 — not OSI-approved. Verified from the upstream repository on 2026-12-06.
 
 ## Resources
 

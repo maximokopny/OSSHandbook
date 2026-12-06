@@ -1,6 +1,10 @@
 ---
 title: Consul
 parent: State Management
+license: BUSL-1.1
+status: source-available
+repo: https://github.com/hashicorp/consul
+last_verified: 2026-12-06
 ---
 
 # Consul
@@ -14,6 +18,10 @@ HashiCorp Consul is a service networking platform that provides service discover
 - Health checking and automatic service health-based routing
 - Leader election and multi-datacenter federation
 - Secure service mesh communication via Connect
+
+## Licence
+
+BUSL-1.1 — not OSI-approved. Verified from the upstream repository on 2026-12-06.
 
 ## Resources
 

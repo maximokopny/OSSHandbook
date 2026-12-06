@@ -1,6 +1,10 @@
 ---
 title: Age
 parent: Secrets Management
+license: BSD-3-Clause
+status: active
+repo: https://github.com/FiloSottile/age
+last_verified: 2026-12-06
 ---
 
 # Age
@@ -17,6 +21,10 @@ Age is a simple, modern, and secure file encryption tool designed as a lightweig
 ## Notes for administrators
 
 Store recipient public keys in version control, but keep identity (private key) files out of Git and back them up securely.
+
+## Licence
+
+BSD-3-Clause — OSI-approved. Verified from the upstream repository on 2026-12-06.
 
 ## Resources
 

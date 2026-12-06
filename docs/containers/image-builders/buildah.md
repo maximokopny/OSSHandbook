@@ -1,6 +1,10 @@
 ---
 title: Buildah
 parent: Image Builders
+license: Apache-2.0
+status: active
+repo: https://github.com/containers/buildah
+last_verified: 2026-12-06
 ---
 
 # Buildah
@@ -14,6 +18,10 @@ Because it separates building from running, Buildah is often paired with Podman 
 - Builds OCI and Docker-format images using existing container filesystems.
 - Works without a daemon and supports running build steps in containers.
 - Can create images directly from a Dockerfile or interactively from scratch.
+
+## Licence
+
+Apache-2.0 — OSI-approved. Verified from the upstream repository on 2026-12-06.
 
 ## Resources
 

@@ -1,6 +1,10 @@
 ---
 title: Argo CD
 parent: GitOps and Delivery
+license: Apache-2.0
+status: active
+repo: https://github.com/argoproj/argo-cd
+last_verified: 2026-12-06
 ---
 
 # Argo CD
@@ -14,6 +18,10 @@ Argo CD automates the deployment of Kubernetes manifests, Helm charts, Kustomize
 - Application state is defined and audited in Git; anything in Git is reproducible.
 - Supports sync policies, automatic health assessment and rollback to prior states.
 - Provides a web UI, CLI and API for managing applications across clusters.
+
+## Licence
+
+Apache-2.0 — OSI-approved. Verified from the upstream repository on 2026-12-06.
 
 ## Resources
 

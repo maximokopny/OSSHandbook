@@ -1,6 +1,10 @@
 ---
 title: Etcd
 parent: State Management
+license: Apache-2.0
+status: active
+repo: https://github.com/etcd-io/etcd
+last_verified: 2026-12-06
 ---
 
 # Etcd
@@ -18,6 +22,10 @@ Etcd is a strongly consistent, distributed key-value store that provides reliabl
 ## Notes for administrators
 
 Health and performance of etcd directly affect the stability of dependent systems such as Kubernetes; tune disk I/O, snapshotting, and quorum-aware sizing carefully, and always back up the data dir.
+
+## Licence
+
+Apache-2.0 — OSI-approved. Verified from the upstream repository on 2026-12-06.
 
 ## Resources
 

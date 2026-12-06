@@ -1,6 +1,10 @@
 ---
 title: Apache Kafka
 parent: Message Brokers
+license: Apache-2.0
+status: active
+repo: https://github.com/apache/kafka
+last_verified: 2026-12-06
 ---
 
 # Apache Kafka
@@ -8,6 +12,10 @@ parent: Message Brokers
 Apache Kafka is a distributed event streaming platform designed for high-throughput, fault-tolerant data pipelines. It stores messages in a partitioned, ordered commit log, with producers, consumers, consumer groups and exactly-once semantics.
 
 Kafka is the standard backbone for event-driven architectures, log aggregation, stream processing (Kafka Streams, ksqlDB) and CDC pipelines.
+
+## Licence
+
+Apache-2.0 — OSI-approved. Verified from the upstream repository on 2026-12-06.
 
 ## Resources
 

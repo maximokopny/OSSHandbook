@@ -1,6 +1,10 @@
 ---
 title: Sealed Secrets
 parent: Secrets Management
+license: Apache-2.0
+status: active
+repo: https://github.com/bitnami-labs/sealed-secrets
+last_verified: 2026-12-06
 ---
 
 # Sealed Secrets
@@ -17,6 +21,10 @@ Sealed Secrets is a Kubernetes-native tool from Bitnami that encrypts secrets in
 ## Notes for administrators
 
 The controller's encryption key is stored in the cluster, so the sealed secret binding should be re-created if a cluster is rebuilt; back it up to recover access to existing data.
+
+## Licence
+
+Apache-2.0 — OSI-approved. Verified from the upstream repository on 2026-12-06.
 
 ## Resources
 

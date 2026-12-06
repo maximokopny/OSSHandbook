@@ -1,6 +1,10 @@
 ---
 title: Serf
 parent: State Management
+license: MPL-2.0
+status: active
+repo: https://github.com/hashicorp/serf
+last_verified: 2026-12-06
 ---
 
 # Serf
@@ -17,6 +21,10 @@ Serf is a decentralized cluster membership, failure detection, and gossip protoc
 ## Notes for administrators
 
 Because Serf is a foundational library, it is often embedded within orchestration tools rather than run directly; review whether an embedded use case is a better fit before deploying it standalone.
+
+## Licence
+
+MPL-2.0 — OSI-approved. Verified from the upstream repository on 2026-12-06.
 
 ## Resources
 

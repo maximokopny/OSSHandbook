@@ -1,6 +1,10 @@
 ---
 title: Podman
 parent: Container Engines
+license: Apache-2.0
+status: active
+repo: https://github.com/containers/podman
+last_verified: 2026-12-06
 ---
 
 # Podman
@@ -14,6 +18,10 @@ It is part of the containers ecosystem and integrates with the same OCI standard
 - Daemonless, so there is no background service to run as a privileged root process.
 - Native support for pods, making the transition from Kubernetes concepts easier.
 - Supports rootless containers, letting unprivileged users run containers securely.
+
+## Licence
+
+Apache-2.0 — OSI-approved. Verified from the upstream repository on 2026-12-06.
 
 ## Resources
 

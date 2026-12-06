@@ -1,6 +1,10 @@
 ---
 title: Nomad
 parent: Cluster Schedulers
+license: BUSL-1.1
+status: source-available
+repo: https://github.com/hashicorp/nomad
+last_verified: 2026-12-06
 ---
 
 # Nomad
@@ -14,6 +18,10 @@ Nomad is designed to be easy to operate, integrates with HashiCorp Consul for se
 - Single-server and multi-region deployment with a small operational surface.
 - Schedules containers (Docker, containerd) as well as raw executables and VMs.
 - Combines well with Consul and Vault for a full HashiCorp stack.
+
+## Licence
+
+BUSL-1.1 — not OSI-approved. Verified from the upstream repository on 2026-12-06.
 
 ## Resources
 

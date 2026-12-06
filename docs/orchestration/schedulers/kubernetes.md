@@ -1,6 +1,10 @@
 ---
 title: Kubernetes
 parent: Cluster Schedulers
+license: Apache-2.0
+status: active
+repo: https://github.com/kubernetes/kubernetes
+last_verified: 2026-12-06
 ---
 
 # Kubernetes
@@ -14,6 +18,10 @@ Kubernetes provides a declarative model in which you describe the desired state,
 - Declarative API built around the etcd-backed control plane.
 - Runs on many cloud and on-premises infrastructures, and on top of runtimes such as containerd.
 - Extensible through controllers, operators, custom resources and the service mesh ecosystem.
+
+## Licence
+
+Apache-2.0 — OSI-approved. Verified from the upstream repository on 2026-12-06.
 
 ## Resources
 

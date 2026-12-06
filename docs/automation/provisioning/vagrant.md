@@ -1,6 +1,10 @@
 ---
 title: HashiCorp Vagrant
 parent: Provisioning
+license: MIT
+status: active
+repo: https://github.com/hashicorp/vagrant
+last_verified: 2026-12-06
 ---
 
 # HashiCorp Vagrant
@@ -13,6 +17,10 @@ HashiCorp Vagrant is a command-line tool for building and managing disposable de
 - Works across VirtualBox, VMware, Hyper-V, Docker, and more
 - Reproducible boxes and provisioners for consistent setups
 - Easy team sharing of environment definitions via version control
+
+## Licence
+
+MIT — OSI-approved. Verified from the upstream repository on 2026-12-06.
 
 ## Resources
 

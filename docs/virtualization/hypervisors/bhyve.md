@@ -1,6 +1,10 @@
 ---
 title: bhyve
 parent: Hypervisors
+license: BSD-2-Clause
+status: active
+repo: https://github.com/freebsd/freebsd-src
+last_verified: 2026-12-06
 ---
 
 # bhyve
@@ -14,6 +18,10 @@ For administrators running FreeBSD, bhyve provides a native virtualisation solut
 - Kernel-resident and controlled via the bhyve utilities, libvirt or management front ends.
 - Supports virtual machines with virtio devices for good performance.
 - Typically used together with ZFS for snapshots and space-efficient storage.
+
+## Licence
+
+BSD-2-Clause — OSI-approved. Verified from the upstream repository on 2026-12-06.
 
 ## Resources
 

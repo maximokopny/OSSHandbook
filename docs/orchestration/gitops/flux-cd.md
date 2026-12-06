@@ -1,6 +1,10 @@
 ---
 title: Flux CD
 parent: GitOps and Delivery
+license: Apache-2.0
+status: active
+repo: https://github.com/fluxcd/flux2
+last_verified: 2026-12-06
 ---
 
 # Flux CD
@@ -14,6 +18,10 @@ Flux is a CNCF graduated project that provides source, Kustomize and Helm contro
 - Synchronises cluster state from Git and remediates drift automatically.
 - Supports both plain YAML manifests and Helm releases via dedicated controllers.
 - Integrates with image automation and dependency update workflows.
+
+## Licence
+
+Apache-2.0 — OSI-approved. Verified from the upstream repository on 2026-12-06.
 
 ## Resources
 

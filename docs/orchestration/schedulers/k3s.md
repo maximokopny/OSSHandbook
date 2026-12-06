@@ -1,6 +1,10 @@
 ---
 title: K3s
 parent: Cluster Schedulers
+license: Apache-2.0
+status: active
+repo: https://github.com/k3s-io/k3s
+last_verified: 2026-12-06
 ---
 
 # K3s
@@ -14,6 +18,10 @@ K3s is intended for edge computing, IoT, small servers and development environme
 - A single binary plus a small footprint, ideal for constrained hardware.
 - Package management and installation are simplified compared to full Kubernetes.
 - Suitable as a quick way to stand up a real Kubernetes cluster on a single node.
+
+## Licence
+
+Apache-2.0 — OSI-approved. Verified from the upstream repository on 2026-12-06.
 
 ## Resources
 

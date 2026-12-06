@@ -1,6 +1,10 @@
 ---
 title: OpenBao
 parent: Secrets Management
+license: MPL-2.0
+status: active
+repo: https://github.com/openbao/openbao
+last_verified: 2026-12-06
 ---
 
 # OpenBao
@@ -18,6 +22,10 @@ OpenBao is an open-source, community-driven fork of HashiCorp Vault that preserv
 ## Notes for administrators
 
 Because OpenBao is a Vault fork, existing Vault workflows, documented tooling, and migration tooling often apply with minimal changes. Always review the current release notes for compatibility details before moving production workloads.
+
+## Licence
+
+MPL-2.0 — OSI-approved. Verified from the upstream repository on 2026-12-06.
 
 ## Resources
 
