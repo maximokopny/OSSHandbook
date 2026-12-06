@@ -50,11 +50,10 @@ An empty field is better than a guessed one.
 - [sleuth-kit](../security/forensics/sleuth-kit.md)
 - [wallarm](../security/waf/wallarm.md)
 
-### storage (9)
+### storage (8)
 
 - [bacula](../storage/backup/bacula.md)
 - [btrfs-snapshots](../storage/backup/btrfs-snapshots.md)
-- [duplicacy](../storage/backup/duplicacy.md)
 - [zfs-snapshots](../storage/backup/zfs-snapshots.md)
 - [ctld](../storage/block/ctld.md)
 - [beegfs](../storage/distributed/beegfs.md)
@@ -62,22 +61,19 @@ An empty field is better than a guessed one.
 - [garage](../storage/object/garage.md)
 - [mdadm](../storage/raid/mdadm.md)
 
-### development (9)
+### development (7)
 
 - [gdb](../development/debugging/gdb.md)
 - [ltrace](../development/debugging/ltrace.md)
 - [valgrind](../development/debugging/valgrind.md)
 - [cpp](../development/programming-languages/cpp.md)
 - [javascript](../development/programming-languages/javascript.md)
-- [lua](../development/programming-languages/lua.md)
 - [shell](../development/programming-languages/shell.md)
-- [forgejo](../development/version-control/forgejo.md)
 - [qt-creator](../development/workspace/qt-creator.md)
 
-### communications (10)
+### communications (9)
 
 - [claws-mail](../communications/email/claws-mail.md)
-- [exim](../communications/email/exim.md)
 - [funkwhale](../communications/fediverse/funkwhale.md)
 - [collabora](../communications/hubs/collabora.md)
 - [conduit](../communications/messaging/conduit.md)
@@ -115,4 +111,4 @@ An empty field is better than a guessed one.
 - [mattermost](../engineering/srm/mattermost.md)
 - [odoo-purchase](../engineering/srm/odoo-purchase.md)
 
-Total: 78 pages.
+Total: 74 pages.
