@@ -3,7 +3,7 @@ remote_theme: just-the-docs/just-the-docs@v0.8.2
 title: OSS Handbook
 description: An open-source encyclopedia of open technologies for systems administrators and DevOps engineers.
 
-url: "https://purposefulmeerkat943.github.io"
+url: "https://maximokopny.github.io"
 baseurl: "/OSSHandbook"
 
 permalink: pretty
