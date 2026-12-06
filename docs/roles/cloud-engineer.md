@@ -7,6 +7,27 @@ parent: IT Roles
 
 The Cloud Engineer builds and operates infrastructure on cloud platforms — AWS, Azure, GCP or private clouds like OpenStack. The role combines infrastructure as code, cloud-native services and cost/resilience thinking, and often overlaps with DevOps and Platform roles depending on the company. This page maps the role into its responsibility domains and the concrete technologies that belong to each one.
 
+A profile has two layers: the **core**, mandatory for everyone with production access, and the **role-specific** scope described below.
+
+## Core requirements (mandatory)
+
+See [Core Competencies](../career/core/index.md) for the full requirements. The third column states whether the role owns the competency or only has to respect it.
+
+| ID | Competency | Position in this role |
+|---|---|---|
+| [SEC-01](../career/core/authentication.md) | Authentication and accounts | Owns cloud identities and roles |
+| [SEC-02](../career/core/secret-management.md) | Secrets and credentials | Owns cloud credentials and keys |
+| [SEC-03](../career/core/least-privilege.md) | Least privilege | Owns IAM least privilege |
+| [SEC-04](../career/core/patch-management.md) | Patch and vulnerability lifecycle | Applies: image and runtime patching |
+| [SEC-05](../career/core/backup-restore.md) | Backup and verified restore | Applies: cloud backups and snapshots, verified |
+| [SEC-06](../career/core/encryption.md) | Encryption in transit and at rest | Applies: KMS, TLS and encryption at rest |
+| [SEC-07](../career/core/auditing.md) | Auditing and activity logging | Owns cloud audit logs |
+| [SEC-08](../career/core/remote-access.md) | Remote administrative access | Applies: access via SSO and bastion |
+| [SEC-09](../career/core/data-classification.md) | Data classification and retention | Applies: data residency and retention |
+| [SEC-10](../career/core/incident-response.md) | Incident detection and escalation | Applies: cloud incident escalation |
+| [NET-01](../career/core/networking.md) | Networking fundamentals | Owns VPC networking and diagnosis |
+| [DOC-01](../career/core/documentation.md) | Documentation and runbooks | Owns infrastructure documentation |
+
 ## Job duties
 
 1. Provision cloud infrastructure: VPCs, VMs, storage, IAM ([IaaS provisioning](#iaas-provisioning)).

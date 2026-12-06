@@ -7,6 +7,27 @@ parent: IT Roles
 
 The Software Engineer develops, tests and maintains software products. This is the umbrella role for anyone writing production code; specialized variants are listed separately (Frontend, Backend, Fullstack) plus language-focused specializations such as Python or Java developers.
 
+A profile has two layers: the **core**, mandatory for everyone with production access, and the **role-specific** scope described below.
+
+## Core requirements (mandatory)
+
+See [Core Competencies](../career/core/index.md) for the full requirements. The third column states whether the role owns the competency or only has to respect it.
+
+| ID | Competency | Position in this role |
+|---|---|---|
+| [SEC-01](../career/core/authentication.md) | Authentication and accounts | Owns service identities |
+| [SEC-02](../career/core/secret-management.md) | Secrets and credentials | Owns secrets handling in code |
+| [SEC-03](../career/core/least-privilege.md) | Least privilege | Applies: least privilege for services |
+| [SEC-04](../career/core/patch-management.md) | Patch and vulnerability lifecycle | Applies: dependency and image patching |
+| [SEC-05](../career/core/backup-restore.md) | Backup and verified restore | Understands: recovery owned by operations; migrations reversible |
+| [SEC-06](../career/core/encryption.md) | Encryption in transit and at rest | Applies: TLS and key handling |
+| [SEC-07](../career/core/auditing.md) | Auditing and activity logging | Owns application audit logging |
+| [SEC-08](../career/core/remote-access.md) | Remote administrative access | Understands: production access via approved paths |
+| [SEC-09](../career/core/data-classification.md) | Data classification and retention | Owns data classification inside the service |
+| [SEC-10](../career/core/incident-response.md) | Incident detection and escalation | Applies: failure signals reach on-call |
+| [NET-01](../career/core/networking.md) | Networking fundamentals | Applies: diagnosing connectivity from the application |
+| [DOC-01](../career/core/documentation.md) | Documentation and runbooks | Owns design and API documentation |
+
 ## Job duties
 
 1. Design, implement and maintain application features ([Development](#development)).

@@ -7,6 +7,27 @@ parent: IT Roles
 
 SRE applies software engineering to operations: reliability is defined by measurable Service Level Objectives (SLOs) and error budgets, and the engineer owns detection, mitigation and prevention end to end. This page maps the role into its responsibility domains and the concrete technologies that belong to each one.
 
+A profile has two layers: the **core**, mandatory for everyone with production access, and the **role-specific** scope described below.
+
+## Core requirements (mandatory)
+
+See [Core Competencies](../career/core/index.md) for the full requirements. The third column states whether the role owns the competency or only has to respect it.
+
+| ID | Competency | Position in this role |
+|---|---|---|
+| [SEC-01](../career/core/authentication.md) | Authentication and accounts | Owns service identities at scale |
+| [SEC-02](../career/core/secret-management.md) | Secrets and credentials | Owns secret delivery to services |
+| [SEC-03](../career/core/least-privilege.md) | Least privilege | Applies: least privilege in automation |
+| [SEC-04](../career/core/patch-management.md) | Patch and vulnerability lifecycle | Applies: patching at fleet scale |
+| [SEC-05](../career/core/backup-restore.md) | Backup and verified restore | Owns restore verification and drills |
+| [SEC-06](../career/core/encryption.md) | Encryption in transit and at rest | Applies: TLS automation and rotation |
+| [SEC-07](../career/core/auditing.md) | Auditing and activity logging | Owns observability of security-relevant events |
+| [SEC-08](../career/core/remote-access.md) | Remote administrative access | Applies: access paths and break-glass |
+| [SEC-09](../career/core/data-classification.md) | Data classification and retention | Applies: telemetry retention versus data retention |
+| [SEC-10](../career/core/incident-response.md) | Incident detection and escalation | Owns incident command and escalation |
+| [NET-01](../career/core/networking.md) | Networking fundamentals | Owns network diagnosis as part of reliability |
+| [DOC-01](../career/core/documentation.md) | Documentation and runbooks | Owns runbooks and postmortems |
+
 ## Job duties
 
 1. Define and maintain SLOs and error budgets for core services ([SLO and error budgets](#slo-and-error-budgets)).

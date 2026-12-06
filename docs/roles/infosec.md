@@ -7,6 +7,27 @@ parent: IT Roles
 
 InfoSec is the security program owner: it writes the policies, runs the audit evidence, and leads incident response end to end. Where SecOps operates the detection tooling, InfoSec decides what is protected, how to respond when something happens, and how to prove compliance. This page maps the role into its responsibility domains and the concrete technologies that belong to each one.
 
+A profile has two layers: the **core**, mandatory for everyone with production access, and the **role-specific** scope described below.
+
+## Core requirements (mandatory)
+
+See [Core Competencies](../career/core/index.md) for the full requirements. The third column states whether the role owns the competency or only has to respect it.
+
+| ID | Competency | Position in this role |
+|---|---|---|
+| [SEC-01](../career/core/authentication.md) | Authentication and accounts | Owns identity assurance |
+| [SEC-02](../career/core/secret-management.md) | Secrets and credentials | Owns response to credential compromise |
+| [SEC-03](../career/core/least-privilege.md) | Least privilege | Applies: least privilege review |
+| [SEC-04](../career/core/patch-management.md) | Patch and vulnerability lifecycle | Applies: vulnerability oversight |
+| [SEC-05](../career/core/backup-restore.md) | Backup and verified restore | Understands: recovery capability and its testing |
+| [SEC-06](../career/core/encryption.md) | Encryption in transit and at rest | Owns cryptographic standards |
+| [SEC-07](../career/core/auditing.md) | Auditing and activity logging | Owns log retention and evidence handling |
+| [SEC-08](../career/core/remote-access.md) | Remote administrative access | Understands: access paths and their weaknesses |
+| [SEC-09](../career/core/data-classification.md) | Data classification and retention | Owns data classification |
+| [SEC-10](../career/core/incident-response.md) | Incident detection and escalation | Owns incident response and investigation |
+| [NET-01](../career/core/networking.md) | Networking fundamentals | Applies: network forensics |
+| [DOC-01](../career/core/documentation.md) | Documentation and runbooks | Owns incident response playbooks |
+
 ## Job duties
 
 1. Write and maintain security policies, standards and procedures ([Policy and governance](#policy-and-governance)).

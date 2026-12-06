@@ -7,6 +7,27 @@ parent: IT Roles
 
 DevSecOps embeds security into the software delivery lifecycle instead of bolting it on at the end. The practitioner extends the DevOps pipeline with automated checks: scanning code, dependencies and container images for vulnerabilities, detecting secrets, and enforcing policy as code. This page maps the role into its responsibility domains and the concrete technologies that belong to each one.
 
+A profile has two layers: the **core**, mandatory for everyone with production access, and the **role-specific** scope described below.
+
+## Core requirements (mandatory)
+
+See [Core Competencies](../career/core/index.md) for the full requirements. The third column states whether the role owns the competency or only has to respect it.
+
+| ID | Competency | Position in this role |
+|---|---|---|
+| [SEC-01](../career/core/authentication.md) | Authentication and accounts | Applies: identity in pipelines |
+| [SEC-02](../career/core/secret-management.md) | Secrets and credentials | Owns secrets in CI and CD |
+| [SEC-03](../career/core/least-privilege.md) | Least privilege | Applies: least privilege for runners |
+| [SEC-04](../career/core/patch-management.md) | Patch and vulnerability lifecycle | Owns vulnerability scanning in the pipeline |
+| [SEC-05](../career/core/backup-restore.md) | Backup and verified restore | Understands: recovery of pipeline state and artefacts |
+| [SEC-06](../career/core/encryption.md) | Encryption in transit and at rest | Owns signing and TLS in the pipeline |
+| [SEC-07](../career/core/auditing.md) | Auditing and activity logging | Owns the pipeline audit trail |
+| [SEC-08](../career/core/remote-access.md) | Remote administrative access | Applies: access to runners and agents |
+| [SEC-09](../career/core/data-classification.md) | Data classification and retention | Applies: no production data in CI |
+| [SEC-10](../career/core/incident-response.md) | Incident detection and escalation | Owns security escalation from the pipeline |
+| [NET-01](../career/core/networking.md) | Networking fundamentals | Applies: diagnosing pipeline connectivity |
+| [DOC-01](../career/core/documentation.md) | Documentation and runbooks | Owns documentation of security gates |
+
 ## Job duties
 
 1. Embed SAST and DAST checks into the delivery pipeline ([SAST and DAST](#sast-and-dast)).

@@ -7,6 +7,27 @@ parent: IT Roles
 
 The Database Administrator owns the databases: installation, configuration, performance, backups, replication and user access. The role is distinct from a developer because its success is measured by availability, integrity and recoverability rather than by features. This page maps the role into its responsibility domains and the concrete technologies that belong to each one.
 
+A profile has two layers: the **core**, mandatory for everyone with production access, and the **role-specific** scope described below.
+
+## Core requirements (mandatory)
+
+See [Core Competencies](../career/core/index.md) for the full requirements. The third column states whether the role owns the competency or only has to respect it.
+
+| ID | Competency | Position in this role |
+|---|---|---|
+| [SEC-01](../career/core/authentication.md) | Authentication and accounts | Owns database accounts and roles |
+| [SEC-02](../career/core/secret-management.md) | Secrets and credentials | Owns database credentials; no shared passwords |
+| [SEC-03](../career/core/least-privilege.md) | Least privilege | Owns grants and the role model |
+| [SEC-04](../career/core/patch-management.md) | Patch and vulnerability lifecycle | Owns patching of database engines |
+| [SEC-05](../career/core/backup-restore.md) | Backup and verified restore | Owns backups and restores of databases |
+| [SEC-06](../career/core/encryption.md) | Encryption in transit and at rest | Applies: TLS to the database and encryption at rest |
+| [SEC-07](../career/core/auditing.md) | Auditing and activity logging | Owns database audit logging |
+| [SEC-08](../career/core/remote-access.md) | Remote administrative access | Applies: access through a bastion, never a public database |
+| [SEC-09](../career/core/data-classification.md) | Data classification and retention | Owns retention and deletion inside the database |
+| [SEC-10](../career/core/incident-response.md) | Incident detection and escalation | Applies: escalation for database outages |
+| [NET-01](../career/core/networking.md) | Networking fundamentals | Applies: diagnosing connectivity and replication |
+| [DOC-01](../career/core/documentation.md) | Documentation and runbooks | Owns schema and runbook documentation |
+
 ## Job duties
 
 1. Install, configure and upgrade database engines ([Relational database engines](#relational-database-engines)).

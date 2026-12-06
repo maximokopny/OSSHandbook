@@ -7,6 +7,27 @@ parent: IT Roles
 
 The Backend Developer builds the server side of applications: business logic, data processing, APIs, integration with databases and external services. The role often specializes by language (Python, Java, Go, C#, PHP, Ruby...), but the responsibility domains stay the same.
 
+A profile has two layers: the **core**, mandatory for everyone with production access, and the **role-specific** scope described below.
+
+## Core requirements (mandatory)
+
+See [Core Competencies](../career/core/index.md) for the full requirements. The third column states whether the role owns the competency or only has to respect it.
+
+| ID | Competency | Position in this role |
+|---|---|---|
+| [SEC-01](../career/core/authentication.md) | Authentication and accounts | Owns service identities |
+| [SEC-02](../career/core/secret-management.md) | Secrets and credentials | Owns secrets in code and configuration |
+| [SEC-03](../career/core/least-privilege.md) | Least privilege | Applies: service accounts scoped to the application |
+| [SEC-04](../career/core/patch-management.md) | Patch and vulnerability lifecycle | Applies: dependencies and base images are patched |
+| [SEC-05](../career/core/backup-restore.md) | Backup and verified restore | Understands: recovery is owned by operations; migrations must be reversible |
+| [SEC-06](../career/core/encryption.md) | Encryption in transit and at rest | Owns TLS on outbound calls and correct verification |
+| [SEC-07](../career/core/auditing.md) | Auditing and activity logging | Owns application audit logging for security events |
+| [SEC-08](../career/core/remote-access.md) | Remote administrative access | Understands: production access follows approved paths |
+| [SEC-09](../career/core/data-classification.md) | Data classification and retention | Owns handling and retention of the data the service stores |
+| [SEC-10](../career/core/incident-response.md) | Incident detection and escalation | Applies: failures reach the people on call |
+| [NET-01](../career/core/networking.md) | Networking fundamentals | Applies: diagnosing timeouts, DNS and TLS from the application side |
+| [DOC-01](../career/core/documentation.md) | Documentation and runbooks | Owns API documentation and the service runbook |
+
 ## Job duties
 
 1. Design and implement server-side business logic ([Server-side development](#server-side-development)).

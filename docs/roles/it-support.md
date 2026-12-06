@@ -7,6 +7,27 @@ parent: IT Roles
 
 IT Support is the first line of the IT department: it receives user requests, keeps laptops and desktops working, manages accounts and access, and handles the physical side of the office. In a small business this role is often combined with a junior sysadmin who also watches the video surveillance and issues access badges. This page maps the role into its responsibility domains and the concrete technologies that belong to each one.
 
+A profile has two layers: the **core**, mandatory for everyone with production access, and the **role-specific** scope described below.
+
+## Core requirements (mandatory)
+
+See [Core Competencies](../career/core/index.md) for the full requirements. The third column states whether the role owns the competency or only has to respect it.
+
+| ID | Competency | Position in this role |
+|---|---|---|
+| [SEC-01](../career/core/authentication.md) | Authentication and accounts | Owns user accounts and resets |
+| [SEC-02](../career/core/secret-management.md) | Secrets and credentials | Owns credential handling in support workflows |
+| [SEC-03](../career/core/least-privilege.md) | Least privilege | Applies: no standing administrative rights |
+| [SEC-04](../career/core/patch-management.md) | Patch and vulnerability lifecycle | Applies: patching of endpoints |
+| [SEC-05](../career/core/backup-restore.md) | Backup and verified restore | Applies: recovery of user data |
+| [SEC-06](../career/core/encryption.md) | Encryption in transit and at rest | Understands: disk encryption and TLS basics |
+| [SEC-07](../career/core/auditing.md) | Auditing and activity logging | Understands: logs and privacy of user data |
+| [SEC-08](../career/core/remote-access.md) | Remote administrative access | Applies: remote support tools |
+| [SEC-09](../career/core/data-classification.md) | Data classification and retention | Owns handling of user personal data |
+| [SEC-10](../career/core/incident-response.md) | Incident detection and escalation | Owns escalation of security incidents |
+| [NET-01](../career/core/networking.md) | Networking fundamentals | Applies: basic connectivity diagnosis |
+| [DOC-01](../career/core/documentation.md) | Documentation and runbooks | Owns knowledge-base articles |
+
 ## Job duties
 
 1. Handle user tickets and IT requests ([Tickets and request management](#tickets-and-request-management)).

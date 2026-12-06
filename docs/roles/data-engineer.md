@@ -7,6 +7,27 @@ parent: IT Roles
 
 The Data Engineer builds and operates the data flows: extracting data from sources, transforming it, loading it into warehouses or analytical stores, and keeping the pipelines observable and correct. The role sits between the operational databases a DBA runs and the analysis a data analyst performs. This page maps the role into its responsibility domains and the concrete technologies that belong to each one.
 
+A profile has two layers: the **core**, mandatory for everyone with production access, and the **role-specific** scope described below.
+
+## Core requirements (mandatory)
+
+See [Core Competencies](../career/core/index.md) for the full requirements. The third column states whether the role owns the competency or only has to respect it.
+
+| ID | Competency | Position in this role |
+|---|---|---|
+| [SEC-01](../career/core/authentication.md) | Authentication and accounts | Owns pipeline identities |
+| [SEC-02](../career/core/secret-management.md) | Secrets and credentials | Owns pipeline credentials |
+| [SEC-03](../career/core/least-privilege.md) | Least privilege | Applies: scoped service accounts for pipelines |
+| [SEC-04](../career/core/patch-management.md) | Patch and vulnerability lifecycle | Applies: runtime and dependency patching |
+| [SEC-05](../career/core/backup-restore.md) | Backup and verified restore | Applies: pipeline state and data recoverability |
+| [SEC-06](../career/core/encryption.md) | Encryption in transit and at rest | Applies: TLS to sources and encryption of stored data |
+| [SEC-07](../career/core/auditing.md) | Auditing and activity logging | Owns lineage and audit of data movement |
+| [SEC-08](../career/core/remote-access.md) | Remote administrative access | Understands: access via approved paths |
+| [SEC-09](../career/core/data-classification.md) | Data classification and retention | Owns classification and retention inside pipelines |
+| [SEC-10](../career/core/incident-response.md) | Incident detection and escalation | Applies: pipeline failure alerting |
+| [NET-01](../career/core/networking.md) | Networking fundamentals | Applies: diagnosing source connectivity |
+| [DOC-01](../career/core/documentation.md) | Documentation and runbooks | Owns pipeline documentation |
+
 ## Job duties
 
 1. Build and operate extraction pipelines from source systems ([Extraction and pipelines](#extraction-and-pipelines)).

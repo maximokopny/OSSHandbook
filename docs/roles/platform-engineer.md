@@ -7,6 +7,27 @@ parent: IT Roles
 
 The Platform Engineer builds the shared internal platform that developers (and other engineering teams) consume: a thin, standardized layer of Kubernetes clusters, golden paths, CI runners and self-service tools. Where DevOps ships applications and SRE guarantees them, the Platform Engineer owns the reusable substrate. This page maps the role into its responsibility domains and the concrete technologies that belong to each one.
 
+A profile has two layers: the **core**, mandatory for everyone with production access, and the **role-specific** scope described below.
+
+## Core requirements (mandatory)
+
+See [Core Competencies](../career/core/index.md) for the full requirements. The third column states whether the role owns the competency or only has to respect it.
+
+| ID | Competency | Position in this role |
+|---|---|---|
+| [SEC-01](../career/core/authentication.md) | Authentication and accounts | Owns platform identities |
+| [SEC-02](../career/core/secret-management.md) | Secrets and credentials | Owns the secret management platform |
+| [SEC-03](../career/core/least-privilege.md) | Least privilege | Owns the RBAC model of the platform |
+| [SEC-04](../career/core/patch-management.md) | Patch and vulnerability lifecycle | Owns patching of platform components |
+| [SEC-05](../career/core/backup-restore.md) | Backup and verified restore | Owns backup of platform state |
+| [SEC-06](../career/core/encryption.md) | Encryption in transit and at rest | Owns TLS and PKI for the platform |
+| [SEC-07](../career/core/auditing.md) | Auditing and activity logging | Owns audit of platform actions |
+| [SEC-08](../career/core/remote-access.md) | Remote administrative access | Owns access to the platform: SSO, bastion |
+| [SEC-09](../career/core/data-classification.md) | Data classification and retention | Applies: tenant data isolation |
+| [SEC-10](../career/core/incident-response.md) | Incident detection and escalation | Owns platform incident response |
+| [NET-01](../career/core/networking.md) | Networking fundamentals | Owns platform networking |
+| [DOC-01](../career/core/documentation.md) | Documentation and runbooks | Owns platform documentation and self-service guides |
+
 ## Job duties
 
 1. Build the internal developer platform and golden paths ([Internal developer platform](#internal-developer-platform)).
