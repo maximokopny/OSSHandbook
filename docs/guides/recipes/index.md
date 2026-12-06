@@ -1,6 +1,7 @@
 ---
 title: Recipes
 parent: Guides
+grand_parent: Practice
 nav_order: 1
 has_children: true
 ---
