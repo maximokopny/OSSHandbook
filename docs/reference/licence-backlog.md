@@ -42,24 +42,19 @@ An empty field is better than a guessed one.
 - [bird](../networking/routing/bird.md)
 - [lagopus](../networking/switching/lagopus.md)
 
-### security (9)
+### security (5)
 
-- [geli](../security/cryptography/geli.md)
-- [luks](../security/cryptography/luks.md)
 - [univention](../security/directory-services/univention.md)
 - [foremost](../security/forensics/foremost.md)
 - [guymager](../security/forensics/guymager.md)
 - [sleuth-kit](../security/forensics/sleuth-kit.md)
-- [apparmor](../security/hardening/apparmor.md)
-- [selinux](../security/hardening/selinux.md)
 - [wallarm](../security/waf/wallarm.md)
 
-### storage (10)
+### storage (9)
 
 - [bacula](../storage/backup/bacula.md)
 - [btrfs-snapshots](../storage/backup/btrfs-snapshots.md)
 - [duplicacy](../storage/backup/duplicacy.md)
-- [proxmox-backup-server](../storage/backup/proxmox-backup-server.md)
 - [zfs-snapshots](../storage/backup/zfs-snapshots.md)
 - [ctld](../storage/block/ctld.md)
 - [beegfs](../storage/distributed/beegfs.md)
@@ -120,4 +115,4 @@ An empty field is better than a guessed one.
 - [mattermost](../engineering/srm/mattermost.md)
 - [odoo-purchase](../engineering/srm/odoo-purchase.md)
 
-Total: 83 pages.
+Total: 78 pages.
