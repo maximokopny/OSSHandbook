@@ -8,7 +8,7 @@ nav_order: 3
 
 Pages in the software catalogue that do not yet carry a verified licence. Each entry needs a primary source: the upstream LICENSE file, the project's own licensing page, or the distribution's copyright file.
 
-Guessed values are not acceptable here: an empty field is better than a wrong one.
+An empty field is better than a guessed one.
 
 ## Remaining pages
 
@@ -79,20 +79,15 @@ Guessed values are not acceptable here: an empty field is better than a wrong on
 - [forgejo](../development/version-control/forgejo.md)
 - [qt-creator](../development/workspace/qt-creator.md)
 
-### communications (15)
+### communications (10)
 
 - [claws-mail](../communications/email/claws-mail.md)
-- [dovecot](../communications/email/dovecot.md)
 - [exim](../communications/email/exim.md)
 - [funkwhale](../communications/fediverse/funkwhale.md)
 - [collabora](../communications/hubs/collabora.md)
 - [conduit](../communications/messaging/conduit.md)
 - [conversations](../communications/messaging/conversations.md)
-- [jami](../communications/messaging/jami.md)
 - [prosody](../communications/messaging/prosody.md)
-- [simplesx-chat](../communications/messaging/simplesx-chat.md)
-- [freepbx](../communications/voip/freepbx.md)
-- [freeswitch](../communications/voip/freeswitch.md)
 - [incredible-pbx](../communications/voip/incredible-pbx.md)
 - [issabel](../communications/voip/issabel.md)
 - [vitalpbx](../communications/voip/vitalpbx.md)
@@ -125,4 +120,4 @@ Guessed values are not acceptable here: an empty field is better than a wrong on
 - [mattermost](../engineering/srm/mattermost.md)
 - [odoo-purchase](../engineering/srm/odoo-purchase.md)
 
-Total: 88 pages.
+Total: 83 pages.
