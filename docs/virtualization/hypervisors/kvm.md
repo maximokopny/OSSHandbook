@@ -1,6 +1,10 @@
 ---
 title: KVM
 parent: Hypervisors
+license: GPL-2.0
+status: active
+repo: https://github.com/torvalds/linux
+last_verified: 2026-12-06
 ---
 
 # KVM
@@ -14,6 +18,10 @@ KVM is the foundation of most production Linux virtualisation, and when combined
 - Built directly into the Linux kernel, so no separate kernel is needed.
 - Integrates with cgroups and Linux process management for resource control.
 - Often orchestrated through libvirt, QEMU command-line tools or management layers such as Proxmox.
+
+## Licence
+
+GPL-2.0 — OSI-approved. Verified from the upstream repository on 2026-12-06. KVM is part of the Linux kernel and follows its licence.
 
 ## Resources
 
