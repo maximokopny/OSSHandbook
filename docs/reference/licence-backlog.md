@@ -13,9 +13,8 @@ An empty field is better than a guessed one.
 ## Remaining pages
 
 
-### operating-systems (13)
+### operating-systems (12)
 
-- [illumos](../operating-systems/illumos/illumos.md)
 - [debian](../operating-systems/linux/distributions/debian.md)
 - [devuan](../operating-systems/linux/distributions/devuan.md)
 - [independent](../operating-systems/linux/distributions/independent.md)
@@ -61,24 +60,22 @@ An empty field is better than a guessed one.
 - [garage](../storage/object/garage.md)
 - [mdadm](../storage/raid/mdadm.md)
 
-### development (7)
+### development (6)
 
 - [gdb](../development/debugging/gdb.md)
 - [ltrace](../development/debugging/ltrace.md)
-- [valgrind](../development/debugging/valgrind.md)
 - [cpp](../development/programming-languages/cpp.md)
 - [javascript](../development/programming-languages/javascript.md)
 - [shell](../development/programming-languages/shell.md)
 - [qt-creator](../development/workspace/qt-creator.md)
 
-### communications (9)
+### communications (8)
 
 - [claws-mail](../communications/email/claws-mail.md)
 - [funkwhale](../communications/fediverse/funkwhale.md)
 - [collabora](../communications/hubs/collabora.md)
 - [conduit](../communications/messaging/conduit.md)
 - [conversations](../communications/messaging/conversations.md)
-- [prosody](../communications/messaging/prosody.md)
 - [incredible-pbx](../communications/voip/incredible-pbx.md)
 - [issabel](../communications/voip/issabel.md)
 - [vitalpbx](../communications/voip/vitalpbx.md)
@@ -111,4 +108,4 @@ An empty field is better than a guessed one.
 - [mattermost](../engineering/srm/mattermost.md)
 - [odoo-purchase](../engineering/srm/odoo-purchase.md)
 
-Total: 74 pages.
+Total: 71 pages.

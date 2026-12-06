@@ -1,6 +1,10 @@
 ---
 title: illumos
 parent: illumos
+license: CDDL-1.0
+status: active
+repo: https://github.com/illumos/illumos-gate
+last_verified: 2026-12-06
 ---
 
 # illumos
@@ -14,6 +18,10 @@ For administrators it offers capabilities rarely found together elsewhere: ZFS f
 - Uses ZFS as the default filesystem and volume manager.
 - Zones provide efficient, isolated execution environments on a single kernel.
 - DTrace enables safe, low-overhead runtime tracing of the whole system.
+
+## Licence
+
+CDDL-1.0 — OSI-approved, as stated on illumos.org. Some documentation is under the Public Documentation License. The CDDL is not compatible with the GPL.
 
 ## Resources
 
