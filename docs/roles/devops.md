@@ -7,6 +7,27 @@ parent: IT Roles
 
 DevOps unifies development and operations: automate the delivery pipeline, shorten feedback loops, make releases predictable. As a job title it usually means the person who owns CI/CD, infrastructure-as-code, containers and application observability. Because the stack varies a lot between companies, this page maps the role into responsibility domains and the technologies that recur most often in real vacancies.
 
+A profile has two layers: the **core**, mandatory for everyone with production access, and the **role-specific** scope described below.
+
+## Core requirements (mandatory)
+
+All twelve profiles apply to this role; see [Core Competencies](../career/core/index.md) for the full requirements.
+
+| ID | Competency | Why it matters here |
+|---|---|---|
+| [SEC-01](../career/core/authentication.md) | Authentication and accounts | Pipeline identities and service accounts for runners |
+| [SEC-02](../career/core/secret-management.md) | Secrets and credentials | Deploy keys, registry tokens, pipeline secrets |
+| [SEC-03](../career/core/least-privilege.md) | Least privilege | Runners must not hold cluster-admin by default |
+| [SEC-04](../career/core/patch-management.md) | Patch and vulnerability lifecycle | Base images, build agents, runner hosts |
+| [SEC-05](../career/core/backup-restore.md) | Backup and verified restore | State files, cluster state, artefact storage |
+| [SEC-06](../career/core/encryption.md) | Encryption in transit and at rest | Ingress TLS, encrypted state, signed artefacts |
+| [SEC-07](../career/core/auditing.md) | Auditing and activity logging | Who deployed what, and when |
+| [SEC-08](../career/core/remote-access.md) | Remote administrative access | Access to clusters and hosts through SSO or a bastion |
+| [SEC-09](../career/core/data-classification.md) | Data classification and retention | No production data in staging environments |
+| [SEC-10](../career/core/incident-response.md) | Incident detection and escalation | Rollback decisions and the escalation path |
+| [NET-01](../career/core/networking.md) | Networking fundamentals | Diagnosing connectivity, DNS and TLS in pipelines |
+| [DOC-01](../career/core/documentation.md) | Documentation and runbooks | Runbooks for pipelines and platforms |
+
 ## Job duties
 
 1. Build and maintain CI/CD pipelines for application delivery ([CI/CD](#cicd)).
@@ -74,3 +95,4 @@ DevOps unifies development and operations: automate the delivery pipeline, short
 - [Platform Engineer](platform-engineer.md)
 - [DevSecOps](devsecops.md)
 - [System Administrator](sysadmin.md)
+- [Core Competencies](../career/core/index.md)

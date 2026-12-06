@@ -7,6 +7,29 @@ parent: IT Roles
 
 The QA / Test Automation Engineer verifies that software meets its requirements and does not regress, and automates as much of that verification as makes sense. The role spans manual exploration, automated unit to end-to-end tests, and performance/load testing. This page maps the role into its responsibility domains and the concrete technologies that belong to each one.
 
+A profile has two layers: the **core**, mandatory for everyone with production access, and the **role-specific** scope described below.
+
+## Core requirements (mandatory)
+
+The core is mandatory for this role too, but not every competency is *owned* by QA. The third column states which is which: ownership means the role is accountable, understanding means the role must respect the requirement and recognise when it is violated.
+
+| ID | Competency | Position in this role |
+|---|---|---|
+| [SEC-01](../career/core/authentication.md) | Authentication and accounts | Owns test accounts: separate identities, no shared logins in test environments |
+| [SEC-02](../career/core/secret-management.md) | Secrets and credentials | Owns test credentials and API tokens; they never live in test repositories |
+| [SEC-03](../career/core/least-privilege.md) | Least privilege | Applies: test environments get the minimum rights, and access to production data is exceptional |
+| [SEC-04](../career/core/patch-management.md) | Patch and vulnerability lifecycle | Applies: test agents, browsers and container images age like production ones |
+| [SEC-05](../career/core/backup-restore.md) | Backup and verified restore | Understands: QA does not own backups, but must know how test data and environments are restored |
+| [SEC-06](../career/core/encryption.md) | Encryption in transit and at rest | Applies: no disabled certificate verification in tests, TLS enforced in staging |
+| [SEC-07](../career/core/auditing.md) | Auditing and activity logging | Owns traceability of test runs: who ran what, against which build |
+| [SEC-08](../career/core/remote-access.md) | Remote administrative access | Understands: access to test environments follows the same entry points as production |
+| [SEC-09](../career/core/data-classification.md) | Data classification and retention | Owns the rule that production personal data never enters test datasets |
+| [SEC-10](../career/core/incident-response.md) | Incident detection and escalation | Applies: a defect and an incident are different things; a failing test that blocks release is escalated, not filed silently |
+| [NET-01](../career/core/networking.md) | Networking fundamentals | Owns diagnosis of flaky tests caused by DNS, TLS or timeouts rather than by the application |
+| [DOC-01](../career/core/documentation.md) | Documentation and runbooks | Owns test plans and the procedure for rebuilding a test environment |
+
+The distinction matters when hiring: a candidate who does not own backups is not disqualified, but a candidate who cannot explain how test data is restored is.
+
 ## Job duties
 
 1. Write and maintain test plans and test cases ([Unit and integration testing](#unit-and-integration-testing)).
@@ -65,3 +88,4 @@ The QA / Test Automation Engineer verifies that software meets its requirements 
 
 - [DevOps Engineer](devops.md)
 - [Platform Engineer](platform-engineer.md)
+- [Core Competencies](../career/core/index.md)
