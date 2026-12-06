@@ -2,7 +2,7 @@
 
 **OSS Handbook** is an open-source encyclopedia of open technologies — a curated reference for system administrators, DevOps engineers and other IT professionals.
 
-The wiki is organized into three sections: **Theory** (foundations and knowledge), **Tools** (the software encyclopedia), and **Practice** (step-by-step guides for building self-hosted solutions).
+The wiki is organized into four sections: **Career** (skills, roles and levels), **Theory** (foundations and knowledge), **Practice** (step-by-step guides for building self-hosted solutions), and **Tools** (the software encyclopedia).
 
 ## Contents
 
@@ -50,16 +50,19 @@ Browse the sidebar or start at the [table of contents](docs/index.md). Pick a do
 
 ## Hosting
 
-The wiki is built with [Jekyll](https://jekyllrb.com) and the [Just the Docs](https://just-the-docs.com) theme, and is designed to be published on [GitHub Pages](https://pages.github.com).
+The wiki is built with [MkDocs](https://www.mkdocs.org) and the [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/) theme. The navigation in `mkdocs.yml` is generated from the `parent` field in each page's front matter, so do not edit the `nav:` block by hand.
 
-To build locally (the site sources live in `docs/`):
+To build locally:
 
 ```bash
-bundle install
-bundle exec jekyll serve --source docs --destination docs/_site --config docs/_config.yml,docs/_config_local.yml
+pip install mkdocs-material
+python scripts/gen_nav.py
+mkdocs serve
 ```
 
-Then open `http://localhost:4000/OSSHandbook/` (or the address shown in the terminal).
+Then open `http://127.0.0.1:8000/`. A build-only check is `mkdocs build --strict`.
+
+The site is published to [GitHub Pages](https://pages.github.com) by `.github/workflows/pages.yml` on every push to `main`.
 
 ## License
 

@@ -1,25 +1,22 @@
-# Dependencies
-vendor/
-.bundle/
+# Python
+__pycache__/
+.venv/
 
 # Node / tooling
 node_modules/
 .gigatool/
-
-# Jekyll output
-_site/
-.sass-cache/
-.jekyll-cache/
 
 # OS / editor
 .DS_Store
 Thumbs.db
 *.swp
 
-# Logs / temp
-*.logdocs.zip
-# MkDocs
+# MkDocs output
 site/
+
+# Logs / temp
+*.log
+docs.zip
 
 # MultiTool browser artifacts
 .multitool/

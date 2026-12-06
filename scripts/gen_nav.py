@@ -40,8 +40,6 @@ for root, dirs, files in os.walk(DOCS):
             continue
         full = os.path.join(root, name)
         rel = os.path.relpath(full, DOCS).replace('\\', '/')
-        if rel.startswith('_site') or '.jekyll-cache' in rel:
-            continue
         info = meta(full)
         info['path'] = rel
         info['dir'] = os.path.dirname(rel)
@@ -131,9 +129,6 @@ for page in sorted([r for r in roots if r['title'] != 'Reference'], key=sort_key
 config = '''site_name: OSS Handbook
 site_url: https://maximokopny.github.io/OSSHandbook/
 docs_dir: docs
-exclude_docs: |
-  _site/
-  .jekyll-cache/
 theme:
   name: material
   language: en

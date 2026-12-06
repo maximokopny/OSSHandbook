@@ -1,9 +1,6 @@
 site_name: OSS Handbook
 site_url: https://maximokopny.github.io/OSSHandbook/
 docs_dir: docs
-exclude_docs: |
-  _site/
-  .jekyll-cache/
 theme:
   name: material
   language: en
