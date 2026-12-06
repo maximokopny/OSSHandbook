@@ -1,6 +1,6 @@
 ---
 title: Network Engineer
-parent: Learning Paths
+parent: Learning Paths (what to study)
 ---
 
 # Learning Path: Network Engineer

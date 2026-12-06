@@ -1,6 +1,6 @@
 ---
 title: Junior Track
-parent: Tracks
+parent: Tracks (what to build)
 nav_order: 1
 ---
 
@@ -8,7 +8,7 @@ nav_order: 1
 
 The first six months of practical work: enough to operate a small environment without breaking it, and enough evidence to prove it.
 
-This track does not assume a job title. It applies to a junior system administrator, a junior DevOps engineer or a developer who has been given production access. The core is the same for all three; the last module is where the paths start to differ.
+This track does not assume a job title. Modules 2, 3, 5 and 7 are identical for every role: networking, change discipline, credential hygiene, handover. Modules 1, 4 and 6 differ only in the artefact — what exactly gets built, deployed and restored — see [Role variations](#role-variations). The level the track produces is the same for everyone: see [Junior](../levels/junior.md).
 
 **Duration:** 10 to 14 weeks at 8–10 hours per week. **Rule:** a module counts as finished only when its artefact exists and someone else has seen it.
 
@@ -81,6 +81,22 @@ By the end of the track a person can:
 
 **Core link:** [SEC-10](../core/incident-response.md), [DOC-01](../core/documentation.md).
 
+## Role variations
+
+Modules 1, 4 and 6 keep their requirement and change their subject: the artefact must be real, but which artefact depends on what the person will actually operate.
+
+| Role | Module 1 — host | Module 4 — one service | Module 6 — restore |
+|---|---|---|---|
+| System Administrator | a server built from scratch, with packages and enabled services documented | a self-hosted service (mail or file sharing) behind TLS, with a runbook | the service's data directory restored, checksums compared |
+| DevOps Engineer | a server described by committed configuration, rebuilt once from that configuration | a Docker host with Traefik, deployed from a repository | a service volume restored, and the service started from it |
+| Site Reliability Engineer | a server with a monitoring agent and the metrics that matter for its SLO | a service on a dashboard, with one alert that fired correctly and one tested for silence | a restore whose actual recovery time is recorded against the target |
+| SecOps Engineer | a hardened host: baseline applied, audit rules on, password login refused | a service with TLS and authentication-failure logging that reaches an alert | a restore that also shows the audit trail survived |
+| Network Engineer | a resolver or router VM with addressing and routing documented | a service reachable through the path you configured, DNS and TLS termination included | the device configuration restored from backup, resolution verified |
+| Backend Developer | a host running your application and its database | your service in production: build, deploy, schema migration, rollback | the database restored, row counts and a checksum verified |
+| Frontend Developer | a host serving a static build over TLS | a pipeline that builds, deploys and rolls back to the previous artefact | the previous build artefact restored, the rollback proven |
+
+If your role has no row, take the nearest one by artefact and write down which you took and why. A junior data engineer restoring a warehouse is closer to the backend row than to the mail server; the point is that the artefact exists and someone else has seen it, not that the table is exhaustive.
+
 ## Hands-on
 
 The exercises in the core profiles are the practical part of this track. Complete at least these four:
@@ -88,7 +104,7 @@ The exercises in the core profiles are the practical part of this track. Complet
 1. [SEC-02 exercise](../core/secret-management.md#exercise) — a vault with policies, audit and rotation.
 2. [SEC-05 exercise](../core/backup-restore.md#exercise) — a verified restore.
 3. [SEC-08 exercise](../core/remote-access.md#exercise) — key-only SSH through a jump host.
-4. [README of this track](#outcomes) — the traced request from module 2.
+4. the traced request from module 2, kept as the evidence file for [NET-01](../core/networking.md).
 
 ## Self-check
 
@@ -114,4 +130,4 @@ The track is complete when all of the following are true:
 
 ## Next
 
-After this track: the role-specific profile for your direction — [System Administrator](../../roles/sysadmin.md), [DevOps Engineer](../../roles/devops.md) or [QA Engineer](../../roles/qa-engineer.md) — and the middle track, which is not written yet.
+After this track: the role-specific profile for your direction — [System Administrator](../../roles/sysadmin.md), [DevOps Engineer](../../roles/devops.md) or [QA Engineer](../../roles/qa-engineer.md). Then read [Middle](../levels/middle.md) to see what the next level requires; the role-specific middle programme is not written yet.

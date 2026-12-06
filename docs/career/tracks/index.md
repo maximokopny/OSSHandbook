@@ -1,11 +1,11 @@
 ---
-title: Tracks
+title: Tracks (what to build)
 parent: Career
-nav_order: 4
+nav_order: 5
 has_children: true
 ---
 
-# Tracks
+# Tracks (what to build)
 
 A learning path lists what to study. A track lists **what to produce** at each step, in order, so that progress is defined by artefacts rather than by reading.
 

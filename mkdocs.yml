@@ -60,7 +60,12 @@ nav:
       - 'Site Reliability Engineer (SRE)': 'roles/sre.md'
       - 'Software Engineer': 'roles/software-engineer.md'
       - 'System Administrator': 'roles/sysadmin.md'
-    - 'Learning Paths':
+    - 'Levels':
+      - 'career/levels/index.md'
+      - 'Junior': 'career/levels/junior.md'
+      - 'Middle': 'career/levels/middle.md'
+      - 'Senior': 'career/levels/senior.md'
+    - 'Learning Paths (what to study)':
       - 'learning-paths/index.md'
       - 'Backend Developer': 'learning-paths/backend.md'
       - 'DevOps Engineer': 'learning-paths/devops.md'
@@ -69,7 +74,7 @@ nav:
       - 'SecOps / Security Engineer': 'learning-paths/secops.md'
       - 'Site Reliability Engineer': 'learning-paths/sre.md'
       - 'System Administrator': 'learning-paths/sysadmin.md'
-    - 'Tracks':
+    - 'Tracks (what to build)':
       - 'career/tracks/index.md'
       - 'Junior Track': 'career/tracks/junior.md'
   - 'Theory':

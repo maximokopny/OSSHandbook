@@ -1,6 +1,6 @@
 ---
 title: SecOps / Security Engineer
-parent: Learning Paths
+parent: Learning Paths (what to study)
 ---
 
 # Learning Path: SecOps / Security Engineer

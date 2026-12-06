@@ -1,11 +1,11 @@
 ---
-title: Learning Paths
+title: Learning Paths (what to study)
 parent: Career
-nav_order: 3
+nav_order: 4
 has_children: true
 ---
 
-# Learning Paths
+# Learning Paths (what to study)
 
 A learning path answers the question "how do I become an X?" - a structured self-study roadmap for a specific IT role. Each path goes from general knowledge to concrete tools, and finally to the typical stack requested in real vacancies.
 

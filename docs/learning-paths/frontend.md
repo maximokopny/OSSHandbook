@@ -1,6 +1,6 @@
 ---
 title: Frontend Developer
-parent: Learning Paths
+parent: Learning Paths (what to study)
 ---
 
 # Learning Path: Frontend Developer

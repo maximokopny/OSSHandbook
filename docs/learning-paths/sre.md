@@ -1,6 +1,6 @@
 ---
 title: Site Reliability Engineer
-parent: Learning Paths
+parent: Learning Paths (what to study)
 ---
 
 # Learning Path: Site Reliability Engineer

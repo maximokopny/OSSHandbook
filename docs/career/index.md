@@ -30,5 +30,6 @@ The point of evidence is that it settles disputes: the question is not whether a
 
 - [Core Competencies](core/index.md) — all twelve profiles are published: SEC-01 to SEC-10, NET-01 and DOC-01.
 - [IT Roles](../roles/index.md) — seventeen role profiles by domain, being rewritten against competency IDs.
-- [Learning Paths](../learning-paths/index.md) — eight paths from junior to senior.
+- [Levels](levels/index.md) — what junior, middle and senior mean, the same for every role.
+- [Learning Paths](../learning-paths/index.md) — seven paths, one per published role direction.
 - [Tracks](tracks/index.md) — ordered programmes where each module ends with an artefact.

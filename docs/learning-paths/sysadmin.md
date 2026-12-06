@@ -1,6 +1,6 @@
 ---
 title: System Administrator
-parent: Learning Paths
+parent: Learning Paths (what to study)
 ---
 
 # Learning Path: System Administrator
