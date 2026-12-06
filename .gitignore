@@ -18,3 +18,8 @@ Thumbs.db
 
 # Logs / temp
 *.logdocs.zip
+# MkDocs
+site/
+
+# MultiTool browser artifacts
+.multitool/

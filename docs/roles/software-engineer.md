@@ -43,7 +43,6 @@ See [Core Competencies](../career/core/index.md) for the full requirements. The 
 
 - Languages: [Python](../development/programming-languages/python.md), [Go](../development/programming-languages/go.md), [C/C++](../development/programming-languages/cpp.md), [Rust](../development/programming-languages/rust.md), [Java](../development/programming-languages/index.md), [JavaScript/TypeScript](../development/programming-languages/javascript.md).
 - IDEs/editors: [VS Code](../development/workspace/vscode.md), [Neovim](../development/workspace/neovim.md), [Emacs](../development/workspace/emacs.md).
-- Debuggers: [GDB](../development/debugging/gdb.md), [Valgrind](../development/debugging/valgrind.md).
 
 ### Version control
 
@@ -63,6 +62,11 @@ See [Core Competencies](../career/core/index.md) for the full requirements. The 
 
 - Web servers/proxies: [Nginx](../communications/web/nginx.md), [HAProxy](../communications/web/haproxy.md).
 - Message brokers: [RabbitMQ](../message-brokers/rabbitmq.md), [Kafka](../message-brokers/kafka.md).
+
+### Debugging
+
+- [GDB](../development/debugging/gdb.md), [Valgrind](../development/debugging/valgrind.md).
+- [strace](../development/debugging/strace.md), [ltrace](../development/debugging/ltrace.md) for syscall and library tracing.
 
 ## Out of scope
 

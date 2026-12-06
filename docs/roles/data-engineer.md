@@ -31,7 +31,7 @@ See [Core Competencies](../career/core/index.md) for the full requirements. The 
 ## Job duties
 
 1. Build and operate extraction pipelines from source systems ([Extraction and pipelines](#extraction-and-pipelines)).
-2. Transform and process data into analytical shapes (ETL/ELT) ([Transformation and processing (ETL/ELT)](#transformation-and-processing-etl-elt)).
+2. Transform and process data into analytical shapes (ETL/ELT) ([Transformation and processing (ETL/ELT)](#transformation-and-processing-etlelt)).
 3. Maintain warehouses and analytical or object storage ([Storage and warehouses](#storage-and-warehouses)).
 4. Manage data catalogs and lineage ([Data catalogs and governance](#data-catalogs-and-governance)).
 5. Enforce data quality and pipeline observability ([Data quality and observability](#data-quality-and-observability)).

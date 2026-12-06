@@ -55,8 +55,13 @@ See [Core Competencies](../career/core/index.md) for the full requirements. The 
 
 ### Performance and quality
 
-- [Playwright](../development/testing/playwright.md), [Cypress](../development/testing/cypress.md), [Selenium](../development/testing/selenium.md).
 - [SonarQube](../development/analysis/sonarqube.md) for static analysis.
+- Lighthouse and WebPageTest for performance budgets and field metrics.
+
+### Testing
+
+- Unit and component tests: Vitest, Jest, Testing Library.
+- End-to-end: [Playwright](../development/testing/playwright.md), [Cypress](../development/testing/cypress.md), [Selenium](../development/testing/selenium.md).
 
 ### Version control
 

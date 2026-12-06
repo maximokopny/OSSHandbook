@@ -1,0 +1,669 @@
+site_name: OSS Handbook
+site_url: https://maximokopny.github.io/OSSHandbook/
+docs_dir: docs
+exclude_docs: |
+  _site/
+  .jekyll-cache/
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.indexes
+    - navigation.top
+    - navigation.tracking
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+plugins:
+  - search
+extra_css:
+  - stylesheets/extra.css
+nav:
+  - Home: index.md
+  - 'Theory':
+    - 'sections/theory/index.md'
+    - 'Foundations':
+      - 'foundations/index.md'
+      - 'History': 'foundations/history/index.md'
+      - 'Learning': 'foundations/learning/index.md'
+      - 'Licensing': 'foundations/licenses/index.md'
+      - 'Open Protocols': 'foundations/protocols/index.md'
+      - 'Open Standards': 'foundations/standards/index.md'
+      - 'People': 'foundations/people/index.md'
+    - 'Glossary': 'glossary/index.md'
+  - 'Tools':
+    - 'sections/tools/index.md'
+    - 'Operating Systems':
+      - 'operating-systems/index.md'
+      - 'BSD':
+        - 'operating-systems/bsd/index.md'
+        - 'FreeBSD': 'operating-systems/bsd/freebsd.md'
+      - 'illumos family':
+        - 'operating-systems/illumos/index.md'
+        - 'illumos': 'operating-systems/illumos/illumos.md'
+      - 'Linux':
+        - 'operating-systems/linux/index.md'
+        - 'Linux Distributions':
+          - 'operating-systems/linux/distributions/index.md'
+          - 'Debian': 'operating-systems/linux/distributions/debian.md'
+          - 'Devuan': 'operating-systems/linux/distributions/devuan.md'
+          - 'Independent Distributions': 'operating-systems/linux/distributions/independent.md'
+          - 'Kali Linux': 'operating-systems/linux/distributions/kali.md'
+          - 'LMDE (Linux Mint Debian Edition)': 'operating-systems/linux/distributions/lmde.md'
+          - 'MX Linux': 'operating-systems/linux/distributions/mx-linux.md'
+          - 'Parrot OS': 'operating-systems/linux/distributions/parrot.md'
+          - 'PureOS': 'operating-systems/linux/distributions/pureos.md'
+          - 'Raspberry Pi OS': 'operating-systems/linux/distributions/raspberry-pi-os.md'
+          - 'Red Hat Family': 'operating-systems/linux/distributions/redhat-family.md'
+          - 'Ubuntu Server': 'operating-systems/linux/distributions/ubuntu-server.md'
+        - 'GNU/Linux': 'operating-systems/linux/gnu-linux.md'
+      - 'RTOS':
+        - 'operating-systems/rtos/index.md'
+        - 'FreeRTOS': 'operating-systems/rtos/freertos.md'
+        - 'RTEMS': 'operating-systems/rtos/rtems.md'
+        - 'Zephyr': 'operating-systems/rtos/zephyr.md'
+    - 'Virtualization and Compute':
+      - 'virtualization/index.md'
+      - 'Cloud Virtualization':
+        - 'virtualization/cloud-virtualization/index.md'
+        - 'Amazon Web Services': 'virtualization/cloud-virtualization/aws.md'
+        - 'Google Cloud': 'virtualization/cloud-virtualization/gcp.md'
+        - 'Microsoft Azure': 'virtualization/cloud-virtualization/azure.md'
+        - 'OpenStack': 'virtualization/cloud-virtualization/openstack.md'
+      - 'Hosted Virtualization':
+        - 'virtualization/hosted/index.md'
+        - 'Multipass': 'virtualization/hosted/multipass.md'
+        - 'virt-manager': 'virtualization/hosted/virt-manager.md'
+        - 'VirtualBox': 'virtualization/hosted/virtualbox.md'
+      - 'Hypervisors':
+        - 'virtualization/hypervisors/index.md'
+        - 'bhyve': 'virtualization/hypervisors/bhyve.md'
+        - 'KVM': 'virtualization/hypervisors/kvm.md'
+        - 'QEMU': 'virtualization/hypervisors/qemu.md'
+      - 'Isolation Mechanisms':
+        - 'virtualization/isolation/index.md'
+        - 'Cgroups v2': 'virtualization/isolation/cgroups-v2.md'
+        - 'FreeBSD Jails': 'virtualization/isolation/freebsd-jails.md'
+        - 'Linux Namespaces': 'virtualization/isolation/linux-namespaces.md'
+    - 'Containers and Runtimes':
+      - 'containers/index.md'
+      - 'Container Engines':
+        - 'containers/container-engines/index.md'
+        - 'Containerd': 'containers/container-engines/containerd.md'
+        - 'Docker': 'containers/container-engines/docker.md'
+        - 'Podman': 'containers/container-engines/podman.md'
+      - 'Container Runtimes':
+        - 'containers/container-runtimes/index.md'
+        - 'CRI-O': 'containers/container-runtimes/cri-o.md'
+        - 'gVisor': 'containers/container-runtimes/gvisor.md'
+        - 'Kata Containers': 'containers/container-runtimes/kata-containers.md'
+        - 'runc': 'containers/container-runtimes/runc.md'
+      - 'Image Builders':
+        - 'containers/image-builders/index.md'
+        - 'Buildah': 'containers/image-builders/buildah.md'
+      - 'System Containers':
+        - 'containers/system-containers/index.md'
+        - 'Docker in systemd-nspawn': 'containers/system-containers/systemd-nspawn.md'
+        - 'LXC': 'containers/system-containers/lxc.md'
+        - 'LXD': 'containers/system-containers/lxd.md'
+        - 'Proxmox VE': 'containers/system-containers/proxmox-ve.md'
+    - 'Cluster Orchestration':
+      - 'orchestration/index.md'
+      - 'Cluster Operators':
+        - 'orchestration/operators/index.md'
+        - 'Kubebuilder': 'orchestration/operators/kubebuilder.md'
+        - 'Operator Lifecycle Manager': 'orchestration/operators/olm.md'
+        - 'Operator SDK': 'orchestration/operators/operator-sdk.md'
+      - 'Cluster Package Management':
+        - 'orchestration/package-management/index.md'
+        - 'Helm': 'orchestration/package-management/helm.md'
+        - 'Kustomize': 'orchestration/package-management/kustomize.md'
+      - 'Cluster Schedulers':
+        - 'orchestration/schedulers/index.md'
+        - 'Docker Swarm': 'orchestration/schedulers/docker-swarm.md'
+        - 'K3s': 'orchestration/schedulers/k3s.md'
+        - 'Kubernetes': 'orchestration/schedulers/kubernetes.md'
+        - 'Nomad': 'orchestration/schedulers/nomad.md'
+      - 'Distributed Coordination': 'orchestration/coordination/index.md'
+      - 'GitOps and Delivery':
+        - 'orchestration/gitops/index.md'
+        - 'Argo CD': 'orchestration/gitops/argo-cd.md'
+        - 'Flux CD': 'orchestration/gitops/flux-cd.md'
+      - 'Service Mesh':
+        - 'orchestration/service-mesh/index.md'
+        - 'Cilium': 'orchestration/service-mesh/cilium.md'
+        - 'Consul Connect': 'orchestration/service-mesh/consul-connect.md'
+        - 'Istio': 'orchestration/service-mesh/istio.md'
+        - 'Kuma': 'orchestration/service-mesh/kuma.md'
+        - 'Linkerd': 'orchestration/service-mesh/linkerd.md'
+    - 'Networking':
+      - 'networking/index.md'
+      - 'DHCP':
+        - 'networking/dhcp/index.md'
+        - 'ISC DHCP': 'networking/dhcp/isc-dhcp.md'
+        - 'Kea': 'networking/dhcp/kea.md'
+      - 'Diagnostics':
+        - 'networking/diagnostics/index.md'
+        - 'MTR': 'networking/diagnostics/mtr.md'
+        - 'Netcat': 'networking/diagnostics/netcat.md'
+        - 'Tcpdump': 'networking/diagnostics/tcpdump.md'
+        - 'Wireshark': 'networking/diagnostics/wireshark.md'
+      - 'DNS':
+        - 'networking/dns/index.md'
+        - 'AdGuard Home': 'networking/dns/adguard-home.md'
+        - 'BIND 9': 'networking/dns/bind.md'
+        - 'CoreDNS': 'networking/dns/coredns.md'
+        - 'dnsmasq': 'networking/dns/dnsmasq.md'
+        - 'Knot DNS': 'networking/dns/knot.md'
+        - 'PowerDNS': 'networking/dns/powerdns.md'
+        - 'Unbound': 'networking/dns/unbound.md'
+      - 'Firewalls':
+        - 'networking/firewalls/index.md'
+        - 'IPTables': 'networking/firewalls/iptables.md'
+        - 'NFTables': 'networking/firewalls/nftables.md'
+        - 'PF': 'networking/firewalls/pf.md'
+      - 'Intrusion Prevention':
+        - 'networking/intrusion-prevention/index.md'
+        - 'CrowdSec': 'networking/intrusion-prevention/crowdsec.md'
+        - 'Fail2ban': 'networking/intrusion-prevention/fail2ban.md'
+        - 'FreeRADIUS': 'networking/intrusion-prevention/freeradius.md'
+        - 'PacketFence': 'networking/intrusion-prevention/packetfence.md'
+      - 'Load Balancing':
+        - 'networking/load-balancing/index.md'
+        - 'Envoy': 'networking/load-balancing/envoy.md'
+        - 'Keepalived': 'networking/load-balancing/keepalived.md'
+        - 'Traefik': 'networking/load-balancing/traefik.md'
+        - 'Varnish': 'networking/load-balancing/varnish.md'
+      - 'Routing':
+        - 'networking/routing/index.md'
+        - 'Bird': 'networking/routing/bird.md'
+        - 'FRRouting': 'networking/routing/frr.md'
+        - 'Open vSwitch': 'networking/routing/openvswitch.md'
+        - 'VyOS': 'networking/routing/vyos.md'
+      - 'Switching':
+        - 'networking/switching/index.md'
+        - 'FAUCET': 'networking/switching/faucet.md'
+        - 'Lagopus': 'networking/switching/lagopus.md'
+        - 'ONOS': 'networking/switching/onos.md'
+      - 'VPN':
+        - 'networking/vpn/index.md'
+        - 'OpenVPN': 'networking/vpn/openvpn.md'
+        - 'Tailscale': 'networking/vpn/tailscale.md'
+        - 'WireGuard': 'networking/vpn/wireguard.md'
+        - 'ZeroTier': 'networking/vpn/zerotier.md'
+    - 'Security':
+      - 'security/index.md'
+      - 'Authentication':
+        - 'security/authentication/index.md'
+        - 'Authentik': 'security/authentication/authentik.md'
+        - 'Keycloak': 'security/authentication/keycloak.md'
+      - 'Cryptography':
+        - 'security/cryptography/index.md'
+        - 'Geli': 'security/cryptography/geli.md'
+        - 'GnuPG': 'security/cryptography/gnupg.md'
+        - 'LUKS': 'security/cryptography/luks.md'
+      - 'Directory Services':
+        - 'security/directory-services/index.md'
+        - 'FreeIPA': 'security/directory-services/freeipa.md'
+        - 'LLDAP': 'security/directory-services/lldap.md'
+        - 'Samba 4': 'security/directory-services/samba4.md'
+        - 'Univention Corporate Server': 'security/directory-services/univention.md'
+        - 'Zentyal Server': 'security/directory-services/zentyal.md'
+      - 'Forensics':
+        - 'security/forensics/index.md'
+        - 'Foremost': 'security/forensics/foremost.md'
+        - 'Guymager': 'security/forensics/guymager.md'
+        - 'The Sleuth Kit': 'security/forensics/sleuth-kit.md'
+        - 'Volatility': 'security/forensics/volatility.md'
+      - 'Hardening':
+        - 'security/hardening/index.md'
+        - 'AppArmor': 'security/hardening/apparmor.md'
+        - 'Doas': 'security/hardening/doas.md'
+        - 'Lynis': 'security/hardening/lynis.md'
+        - 'SELinux': 'security/hardening/selinux.md'
+        - 'Sudo': 'security/hardening/sudo.md'
+      - 'Monitoring':
+        - 'security/monitoring/index.md'
+        - 'Trivy': 'security/monitoring/trivy.md'
+        - 'Wazuh': 'security/monitoring/wazuh.md'
+      - 'Pentest':
+        - 'security/pentest/index.md'
+        - 'Nmap': 'security/pentest/nmap.md'
+        - 'OpenVAS': 'security/pentest/openvas.md'
+      - 'WAF':
+        - 'security/waf/index.md'
+        - 'Authelia': 'security/waf/authelia.md'
+        - 'ModSecurity': 'security/waf/modsecurity.md'
+        - 'Wallarm': 'security/waf/wallarm.md'
+    - 'Storage':
+      - 'storage/index.md'
+      - 'Backup and Disaster Recovery':
+        - 'storage/backup/index.md'
+        - 'Bacula': 'storage/backup/bacula.md'
+        - 'Barman': 'storage/backup/barman.md'
+        - 'BorgBackup': 'storage/backup/borgbackup.md'
+        - 'Btrfs Snapshots': 'storage/backup/btrfs-snapshots.md'
+        - 'Duplicacy': 'storage/backup/duplicacy.md'
+        - 'Duplicati': 'storage/backup/duplicati.md'
+        - 'Proxmox Backup Server': 'storage/backup/proxmox-backup-server.md'
+        - 'Rclone': 'storage/backup/rclone.md'
+        - 'Restic': 'storage/backup/restic.md'
+        - 'Snapper': 'storage/backup/snapper.md'
+        - 'Timeshift': 'storage/backup/timeshift.md'
+        - 'UrBackup': 'storage/backup/urbackup.md'
+        - 'Velero': 'storage/backup/velero.md'
+        - 'ZFS Snapshots': 'storage/backup/zfs-snapshots.md'
+      - 'Block Storage':
+        - 'storage/block/index.md'
+        - 'DRBD': 'storage/block/drbd.md'
+        - 'FreeBSD ctld': 'storage/block/ctld.md'
+        - 'LVM': 'storage/block/lvm.md'
+        - 'targetcli': 'storage/block/targetcli.md'
+      - 'Distributed Storage':
+        - 'storage/distributed/index.md'
+        - 'BeeGFS': 'storage/distributed/beegfs.md'
+        - 'Ceph': 'storage/distributed/ceph.md'
+        - 'GlusterFS': 'storage/distributed/glusterfs.md'
+        - 'Longhorn': 'storage/distributed/longhorn.md'
+        - 'Lustre': 'storage/distributed/lustre.md'
+        - 'MinIO': 'storage/distributed/minio.md'
+        - 'MooseFS': 'storage/distributed/moosefs.md'
+      - 'Network Filesystems':
+        - 'storage/network-filesystems/index.md'
+        - 'NFS': 'storage/network-filesystems/nfs.md'
+        - 'SMB/CIFS (Samba)': 'storage/network-filesystems/samba.md'
+        - 'SSHFS': 'storage/network-filesystems/sshfs.md'
+      - 'Object Storage':
+        - 'storage/object/index.md'
+        - 'Garage': 'storage/object/garage.md'
+        - 'OpenStack Swift': 'storage/object/swift.md'
+        - 'SeaweedFS': 'storage/object/seaweedfs.md'
+      - 'RAID':
+        - 'storage/raid/index.md'
+        - 'mdadm': 'storage/raid/mdadm.md'
+        - 'OpenZFS': 'storage/raid/openzfs.md'
+    - 'Databases':
+      - 'databases/index.md'
+      - 'Embedded':
+        - 'databases/embedded/index.md'
+        - 'SQLite': 'databases/embedded/sqlite.md'
+      - 'Graph':
+        - 'databases/graph/index.md'
+        - 'Apache AGE': 'databases/graph/apache-age.md'
+        - 'ArangoDB': 'databases/graph/arangodb.md'
+        - 'JanusGraph': 'databases/graph/janusgraph.md'
+        - 'Memgraph': 'databases/graph/memgraph.md'
+        - 'Neo4j Community': 'databases/graph/neo4j.md'
+      - 'NoSQL':
+        - 'databases/nosql/index.md'
+        - 'MongoDB Community Edition': 'databases/nosql/mongodb.md'
+        - 'Redis': 'databases/nosql/redis.md'
+      - 'Relational':
+        - 'databases/relational/index.md'
+        - 'MariaDB': 'databases/relational/mariadb.md'
+        - 'MySQL': 'databases/relational/mysql.md'
+        - 'PostgreSQL': 'databases/relational/postgresql.md'
+      - 'Time-Series':
+        - 'databases/time-series/index.md'
+        - 'ClickHouse': 'databases/time-series/clickhouse.md'
+        - 'InfluxDB': 'databases/time-series/influxdb.md'
+    - 'Development':
+      - 'development/index.md'
+      - 'Analysis':
+        - 'development/analysis/index.md'
+        - 'SonarQube': 'development/analysis/sonarqube.md'
+      - 'Build Systems and Compilers':
+        - 'development/build-systems/index.md'
+        - 'Clang': 'development/build-systems/clang.md'
+        - 'CMake': 'development/build-systems/cmake.md'
+        - 'GCC': 'development/build-systems/gcc.md'
+        - 'LLVM': 'development/build-systems/llvm.md'
+        - 'Make': 'development/build-systems/make.md'
+        - 'Ninja': 'development/build-systems/ninja.md'
+      - 'Debugging and Profiling':
+        - 'development/debugging/index.md'
+        - 'GDB': 'development/debugging/gdb.md'
+        - 'Ltrace': 'development/debugging/ltrace.md'
+        - 'Strace': 'development/debugging/strace.md'
+        - 'Valgrind': 'development/debugging/valgrind.md'
+      - 'Documentation':
+        - 'development/documentation/index.md'
+        - 'Doxygen': 'development/documentation/doxygen.md'
+        - 'MkDocs': 'development/documentation/mkdocs.md'
+        - 'Sphinx': 'development/documentation/sphinx.md'
+      - 'Editors and Workspace':
+        - 'development/workspace/index.md'
+        - 'Emacs': 'development/workspace/emacs.md'
+        - 'Neovim': 'development/workspace/neovim.md'
+        - 'Qt Creator': 'development/workspace/qt-creator.md'
+        - 'Visual Studio Code (OSS)': 'development/workspace/vscode.md'
+      - 'Programming Languages':
+        - 'development/programming-languages/index.md'
+        - 'C/C++': 'development/programming-languages/cpp.md'
+        - 'Go': 'development/programming-languages/go.md'
+        - 'JavaScript': 'development/programming-languages/javascript.md'
+        - 'Lua': 'development/programming-languages/lua.md'
+        - 'Python': 'development/programming-languages/python.md'
+        - 'Rust': 'development/programming-languages/rust.md'
+        - 'Shell': 'development/programming-languages/shell.md'
+        - 'Zig': 'development/programming-languages/zig.md'
+      - 'Reverse Engineering':
+        - 'development/reverse-engineering/index.md'
+        - 'Ghidra': 'development/reverse-engineering/ghidra.md'
+        - 'radare2': 'development/reverse-engineering/radare2.md'
+      - 'Testing':
+        - 'development/testing/index.md'
+        - 'Cypress': 'development/testing/cypress.md'
+        - 'Playwright': 'development/testing/playwright.md'
+        - 'Selenium': 'development/testing/selenium.md'
+      - 'Version Control':
+        - 'development/version-control/index.md'
+        - 'Forgejo': 'development/version-control/forgejo.md'
+        - 'Git': 'development/version-control/git.md'
+        - 'Gitea': 'development/version-control/gitea.md'
+        - 'GitLab Community Edition': 'development/version-control/gitlab.md'
+        - 'GitUI': 'development/version-control/gitui.md'
+        - 'LazyGit': 'development/version-control/lazygit.md'
+    - 'Communications':
+      - 'communications/index.md'
+      - 'Decentralized Messaging':
+        - 'communications/messaging/index.md'
+        - 'Conduit': 'communications/messaging/conduit.md'
+        - 'Conversations': 'communications/messaging/conversations.md'
+        - 'Coturn': 'communications/messaging/coturn.md'
+        - 'Dendrite': 'communications/messaging/dendrite.md'
+        - 'Dino': 'communications/messaging/dino.md'
+        - 'ejabberd': 'communications/messaging/ejabberd.md'
+        - 'Element': 'communications/messaging/element.md'
+        - 'Galene': 'communications/messaging/galene.md'
+        - 'Jami': 'communications/messaging/jami.md'
+        - 'Janus Gateway': 'communications/messaging/janus-gateway.md'
+        - 'Jitsi Meet': 'communications/messaging/jitsi-meet.md'
+        - 'nheko': 'communications/messaging/nheko.md'
+        - 'Prosody IM': 'communications/messaging/prosody.md'
+        - 'Signal': 'communications/messaging/signal.md'
+        - 'SimpleX Chat': 'communications/messaging/simplesx-chat.md'
+        - 'Synapse': 'communications/messaging/synapse.md'
+      - 'Email Infrastructure':
+        - 'communications/email/index.md'
+        - 'ClamAV': 'communications/email/clamav.md'
+        - 'Claws Mail': 'communications/email/claws-mail.md'
+        - 'Dovecot': 'communications/email/dovecot.md'
+        - 'Exim': 'communications/email/exim.md'
+        - 'Postfix': 'communications/email/postfix.md'
+        - 'RainLoop': 'communications/email/rainloop.md'
+        - 'Roundcube': 'communications/email/roundcube.md'
+        - 'Rspamd': 'communications/email/rspamd.md'
+      - 'Federated Social Networks':
+        - 'communications/fediverse/index.md'
+        - 'Funkwhale': 'communications/fediverse/funkwhale.md'
+        - 'Lemmy': 'communications/fediverse/lemmy.md'
+        - 'Mastodon': 'communications/fediverse/mastodon.md'
+        - 'PeerTube': 'communications/fediverse/peertube.md'
+        - 'Pixelfed': 'communications/fediverse/pixelfed.md'
+      - 'IP Telephony':
+        - 'communications/voip/index.md'
+        - 'Asterisk': 'communications/voip/asterisk.md'
+        - 'FreePBX': 'communications/voip/freepbx.md'
+        - 'FreeSWITCH': 'communications/voip/freeswitch.md'
+        - 'Incredible PBX': 'communications/voip/incredible-pbx.md'
+        - 'Issabel': 'communications/voip/issabel.md'
+        - 'Kamailio': 'communications/voip/kamailio.md'
+        - 'VitalPBX': 'communications/voip/vitalpbx.md'
+      - 'Self-Hosted Hubs':
+        - 'communications/hubs/index.md'
+        - 'Collabora': 'communications/hubs/collabora.md'
+        - 'Nextcloud Hub': 'communications/hubs/nextcloud.md'
+        - 'OnlyOffice': 'communications/hubs/onlyoffice.md'
+        - 'ownCloud Infinite Scale': 'communications/hubs/owncloud.md'
+        - 'Pydio Cells': 'communications/hubs/pydio-cells.md'
+      - 'Web Servers and Proxies':
+        - 'communications/web/index.md'
+        - 'Apache HTTP Server': 'communications/web/apache-http-server.md'
+        - 'Caddy': 'communications/web/caddy.md'
+        - 'HAProxy': 'communications/web/haproxy.md'
+        - 'Nginx': 'communications/web/nginx.md'
+    - 'Observability and Monitoring':
+      - 'observability/index.md'
+      - 'Centralized Logging':
+        - 'observability/logging/index.md'
+        - 'Elasticsearch': 'observability/logging/elasticsearch.md'
+        - 'Filebeat': 'observability/logging/filebeat.md'
+        - 'Fluent Bit': 'observability/logging/fluent-bit.md'
+        - 'Fluentd': 'observability/logging/fluentd.md'
+        - 'Grafana Loki': 'observability/logging/loki.md'
+        - 'Graylog': 'observability/logging/graylog.md'
+        - 'Logstash': 'observability/logging/logstash.md'
+        - 'Metricbeat': 'observability/logging/metricbeat.md'
+        - 'Promtail': 'observability/logging/promtail.md'
+        - 'Vector': 'observability/logging/vector.md'
+      - 'Monitoring and Metrics':
+        - 'observability/monitoring/index.md'
+        - 'Netdata': 'observability/monitoring/netdata.md'
+        - 'Node Exporter': 'observability/monitoring/node-exporter.md'
+        - 'Process Exporter': 'observability/monitoring/process-exporter.md'
+        - 'Prometheus': 'observability/monitoring/prometheus.md'
+        - 'VictoriaMetrics': 'observability/monitoring/victoriametrics.md'
+        - 'Zabbix': 'observability/monitoring/zabbix.md'
+      - 'Visualization and Alerting':
+        - 'observability/alerting/index.md'
+        - 'Alertmanager': 'observability/alerting/alertmanager.md'
+        - 'Grafana': 'observability/alerting/grafana.md'
+        - 'Jaeger': 'observability/alerting/jaeger.md'
+        - 'Kibana': 'observability/alerting/kibana.md'
+    - 'Infrastructure Automation':
+      - 'automation/index.md'
+      - 'Configuration Management':
+        - 'automation/configuration-management/index.md'
+        - 'Ansible': 'automation/configuration-management/ansible.md'
+        - 'Chef': 'automation/configuration-management/chef.md'
+        - 'Puppet': 'automation/configuration-management/puppet.md'
+        - 'SaltStack': 'automation/configuration-management/saltstack.md'
+      - 'Infrastructure as Code':
+        - 'automation/iac/index.md'
+        - 'Cloud-Init': 'automation/iac/cloud-init.md'
+        - 'OpenTofu': 'automation/iac/opentofu.md'
+        - 'Pulumi': 'automation/iac/pulumi.md'
+        - 'Terraform': 'automation/iac/terraform.md'
+      - 'Provisioning':
+        - 'automation/provisioning/index.md'
+        - 'Cobbler': 'automation/provisioning/cobbler.md'
+        - 'Foreman': 'automation/provisioning/foreman.md'
+        - 'HashiCorp Packer': 'automation/provisioning/packer.md'
+        - 'HashiCorp Vagrant': 'automation/provisioning/vagrant.md'
+        - 'MAAS': 'automation/provisioning/maas.md'
+      - 'Secrets Management':
+        - 'automation/secrets-management/index.md'
+        - 'Age': 'automation/secrets-management/age.md'
+        - 'External Secrets Operator': 'automation/secrets-management/external-secrets.md'
+        - 'HashiCorp Vault': 'automation/secrets-management/vault.md'
+        - 'OpenBao': 'automation/secrets-management/openbao.md'
+        - 'Sealed Secrets': 'automation/secrets-management/sealed-secrets.md'
+        - 'SOPS': 'automation/secrets-management/sops.md'
+      - 'State Management':
+        - 'automation/state-management/index.md'
+        - 'Apache Zookeeper': 'automation/state-management/zookeeper.md'
+        - 'Consul': 'automation/state-management/consul.md'
+        - 'Etcd': 'automation/state-management/etcd.md'
+        - 'Serf': 'automation/state-management/serf.md'
+    - 'Engineering and Business Systems':
+      - 'engineering/index.md'
+      - 'BI/GIS — Business Intelligence and GIS':
+        - 'engineering/bi-gis/index.md'
+        - 'Apache Superset': 'engineering/bi-gis/apache-superset.md'
+        - 'GRASS GIS': 'engineering/bi-gis/grass-gis.md'
+        - 'JasperReports': 'engineering/bi-gis/jasperreports.md'
+        - 'Metabase': 'engineering/bi-gis/metabase.md'
+        - 'Pentaho': 'engineering/bi-gis/pentaho.md'
+        - 'PostGIS': 'engineering/bi-gis/postgis.md'
+        - 'QGIS': 'engineering/bi-gis/qgis.md'
+      - 'CAD — Engineering Design':
+        - 'engineering/cad/index.md'
+        - 'BRL-CAD': 'engineering/cad/brl-cad.md'
+        - 'FreeCAD': 'engineering/cad/freecad.md'
+        - 'LibreCAD': 'engineering/cad/librecad.md'
+        - 'OpenSCAD': 'engineering/cad/openscad.md'
+        - 'QCAD': 'engineering/cad/qcad.md'
+        - 'Salome': 'engineering/cad/salome.md'
+      - 'CAE/CAM — Engineering Analysis and Manufacturing':
+        - 'engineering/cae-cam/index.md'
+        - 'CalculiX': 'engineering/cae-cam/calculix.md'
+        - 'Code_Aster': 'engineering/cae-cam/code-aster.md'
+        - 'OpenFOAM': 'engineering/cae-cam/openfoam.md'
+        - 'PyCAM': 'engineering/cae-cam/pycam.md'
+      - 'CRM — Customer Relationship Management':
+        - 'engineering/crm/index.md'
+        - 'EspoCRM': 'engineering/crm/espocrm.md'
+        - 'SuiteCRM': 'engineering/crm/suitecrm.md'
+      - 'EAM/ITAM — Asset and IT Management':
+        - 'engineering/eam/index.md'
+        - 'GLPI': 'engineering/eam/glpi.md'
+        - 'NetBox': 'engineering/eam/netbox.md'
+        - 'OCS Inventory': 'engineering/eam/ocs-inventory.md'
+        - 'OpenMAINT': 'engineering/eam/openmaint.md'
+        - 'PartKeepr': 'engineering/eam/partkeepr.md'
+        - 'Snipe-IT': 'engineering/eam/snipe-it.md'
+      - 'ECM/EDMS — Content and Document Management':
+        - 'engineering/ecm-edms/index.md'
+        - 'Alfresco': 'engineering/ecm-edms/alfresco.md'
+        - 'Mayan EDMS': 'engineering/ecm-edms/mayan-edms.md'
+      - 'EDA — Electronics Design':
+        - 'engineering/eda/index.md'
+        - 'Fritzing': 'engineering/eda/fritzing.md'
+        - 'gEDA': 'engineering/eda/geda.md'
+        - 'KiCad': 'engineering/eda/kicad.md'
+        - 'Pcb-rnd': 'engineering/eda/pcb-rnd.md'
+      - 'ERP — Enterprise Resource Planning':
+        - 'engineering/erp/index.md'
+        - 'ERPNext': 'engineering/erp/erpnext.md'
+        - 'iDempiere': 'engineering/erp/idempiere.md'
+        - 'Odoo': 'engineering/erp/odoo.md'
+        - 'Tryton': 'engineering/erp/tryton.md'
+      - 'PMS — Project Management and Bug Tracking':
+        - 'engineering/pms/index.md'
+        - 'Focalboard': 'engineering/pms/focalboard.md'
+        - 'Gitea Issues': 'engineering/pms/gitea-issues.md'
+        - 'MantisBT': 'engineering/pms/mantisbt.md'
+        - 'OpenProject': 'engineering/pms/openproject.md'
+        - 'Redmine': 'engineering/pms/redmine.md'
+        - 'Taiga': 'engineering/pms/taiga.md'
+      - 'SAM — Asset and Resource Monitoring':
+        - 'engineering/sam/index.md'
+        - 'eHour': 'engineering/sam/ehour.md'
+        - 'Kimai': 'engineering/sam/kimai.md'
+      - 'SCM/POS — Supply Chain and Commerce':
+        - 'engineering/scm/index.md'
+        - 'myWMS': 'engineering/scm/mywms.md'
+        - 'OpenBoxes': 'engineering/scm/openboxes.md'
+        - 'SambaPOS': 'engineering/scm/sambapos.md'
+        - 'UniCenta': 'engineering/scm/unicenta.md'
+      - 'SRM — Collaboration and Supply Management':
+        - 'engineering/srm/index.md'
+        - 'Apache OFBiz': 'engineering/srm/apache-ofbiz.md'
+        - 'CryptPad': 'engineering/srm/cryptpad.md'
+        - 'Etherpad': 'engineering/srm/etherpad.md'
+        - 'Mattermost': 'engineering/srm/mattermost.md'
+        - 'Odoo Purchase': 'engineering/srm/odoo-purchase.md'
+        - 'Zulip': 'engineering/srm/zulip.md'
+    - 'Message Brokers':
+      - 'message-brokers/index.md'
+      - 'Apache Kafka': 'message-brokers/kafka.md'
+      - 'NATS': 'message-brokers/nats.md'
+      - 'RabbitMQ': 'message-brokers/rabbitmq.md'
+  - 'Practice':
+    - 'sections/practice/index.md'
+    - 'Guides':
+      - 'guides/index.md'
+      - 'Recipes':
+        - 'guides/recipes/index.md'
+        - 'Add a Firewall Rule (nftables/iptables)': 'guides/recipes/firewall-rule.md'
+        - 'Create and Restore a Logical Volume (LVM)': 'guides/recipes/lvm-create-restore.md'
+        - 'Diagnose DNS Resolution Problems': 'guides/recipes/dns-diagnostics.md'
+        - 'Encrypt a Disk Partition/LUKS': 'guides/recipes/luks-setup.md'
+        - 'Force a Kubernetes Pod Rollout': 'guides/recipes/k8s-rollout.md'
+        - 'Generate and Trust a Self-Signed Certificate': 'guides/recipes/selfsigned-cert.md'
+        - 'Move a Directory Between Servers with rsync': 'guides/recipes/rsync-transfer.md'
+        - 'Schedule a Task with cron/systemd-timer': 'guides/recipes/cron-systemd-timer.md'
+        - 'SSH Key-Based Authentication': 'guides/recipes/ssh-key-auth.md'
+        - 'Take a Quick Snapshot with btrfs/ZFS': 'guides/recipes/snapshot-quick.md'
+      - 'Backup with restic and Borg': 'guides/backup-restic-borg.md'
+      - 'Database Migration to PostgreSQL': 'guides/database-migration-postgresql.md'
+      - 'Docker Host with Traefik': 'guides/docker-host-traefik.md'
+      - 'Git Server with Gitea': 'guides/git-server-gitea.md'
+      - 'IP Telephony': 'guides/ip-telephony.md'
+      - 'Mail Server': 'guides/mail-server.md'
+      - 'Matrix Messenger': 'guides/matrix-messenger.md'
+      - 'Monitoring and Logging': 'guides/monitoring-logging.md'
+      - 'Nextcloud and CRM': 'guides/nextcloud-crm.md'
+      - 'XMPP Messenger': 'guides/xmpp-messenger.md'
+  - 'Career':
+    - 'career/index.md'
+    - 'Core Competencies':
+      - 'career/core/index.md'
+      - 'SEC-01 · Authentication and Accounts': 'career/core/authentication.md'
+      - 'SEC-02 · Secrets and Credentials': 'career/core/secret-management.md'
+      - 'SEC-03 · Least Privilege and Separation of Duties': 'career/core/least-privilege.md'
+      - 'SEC-04 · Patch and Vulnerability Lifecycle': 'career/core/patch-management.md'
+      - 'SEC-05 · Backup and Verified Restore': 'career/core/backup-restore.md'
+      - 'SEC-06 · Encryption in Transit and at Rest': 'career/core/encryption.md'
+      - 'SEC-07 · Auditing and Activity Logging': 'career/core/auditing.md'
+      - 'SEC-08 · Remote Administrative Access': 'career/core/remote-access.md'
+      - 'SEC-09 · Data Classification and Retention': 'career/core/data-classification.md'
+      - 'SEC-10 · Incident Detection and Escalation': 'career/core/incident-response.md'
+      - 'NET-01 · Networking Fundamentals for Operators': 'career/core/networking.md'
+      - 'DOC-01 · Documentation and Runbooks': 'career/core/documentation.md'
+    - 'IT Roles':
+      - 'roles/index.md'
+      - 'Backend Developer': 'roles/backend.md'
+      - 'Cloud Engineer': 'roles/cloud-engineer.md'
+      - 'Data Engineer': 'roles/data-engineer.md'
+      - 'Database Administrator (DBA)': 'roles/dba.md'
+      - 'DevOps Engineer': 'roles/devops.md'
+      - 'DevSecOps': 'roles/devsecops.md'
+      - 'Frontend Developer': 'roles/frontend.md'
+      - 'Fullstack Developer': 'roles/fullstack.md'
+      - 'InfoSec / Incident Response': 'roles/infosec.md'
+      - 'IT Support / Helpdesk': 'roles/it-support.md'
+      - 'Network Engineer': 'roles/network-engineer.md'
+      - 'Platform Engineer': 'roles/platform-engineer.md'
+      - 'QA / Test Automation Engineer': 'roles/qa-engineer.md'
+      - 'SecOps / Security Engineer': 'roles/secops.md'
+      - 'Site Reliability Engineer (SRE)': 'roles/sre.md'
+      - 'Software Engineer': 'roles/software-engineer.md'
+      - 'System Administrator': 'roles/sysadmin.md'
+    - 'Learning Paths':
+      - 'learning-paths/index.md'
+      - 'Backend Developer': 'learning-paths/backend.md'
+      - 'DevOps Engineer': 'learning-paths/devops.md'
+      - 'Frontend Developer': 'learning-paths/frontend.md'
+      - 'Network Engineer': 'learning-paths/network-engineer.md'
+      - 'SecOps / Security Engineer': 'learning-paths/secops.md'
+      - 'Site Reliability Engineer': 'learning-paths/sre.md'
+      - 'System Administrator': 'learning-paths/sysadmin.md'
+    - 'Tracks':
+      - 'career/tracks/index.md'
+      - 'Junior Track': 'career/tracks/junior.md'
+  - 'Reference':
+    - 'reference/index.md'
+    - 'Sources and Licensing': 'reference/sources.md'
+    - 'Page Standards': 'reference/page-standards.md'
+    - 'Licence Backlog': 'reference/licence-backlog.md'
+    - 'Coverage': 'reference/coverage.md'
+  - 'Runbooks':
+    - 'guides/runbooks/index.md'
+    - 'Expired TLS Certificate': 'guides/runbooks/expired-certificates.md'
+    - 'DNS Resolution Failures': 'guides/runbooks/dns-failures.md'
+    - 'Disk Full': 'guides/runbooks/disk-full.md'
+    - 'Mail Delivery Failures': 'guides/runbooks/mail-delivery.md'
+    - 'Backup Job Failed': 'guides/runbooks/backup-failure.md'
+    - 'Service Unreachable': 'guides/runbooks/service-unreachable.md'
+  - 'Decisions':
+    - 'guides/decisions/index.md'
+    - 'Reverse Proxy': 'guides/decisions/reverse-proxy.md'
+    - 'Backup Tool': 'guides/decisions/backups.md'
+    - 'Relational Database': 'guides/decisions/databases.md'

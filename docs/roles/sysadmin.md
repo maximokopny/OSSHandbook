@@ -37,7 +37,7 @@ All twelve profiles apply to this role; see [Core Competencies](../career/core/i
 5. Monitor infrastructure health and respond to alerts ([Monitoring and observability](#monitoring-and-observability)).
 6. Manage basic network services: DHCP, DNS, access, Wi-Fi ([Networking basics](#networking-basics)).
 7. Handle access control: accounts, badges, permissions ([Security basics](#security-basics)).
-8. Automate repetitive operations: scripting, cron, config management ([Automation](#automation)).
+8. Automate repetitive operations: scripting, cron, config management ([Automation](#automation-entry)).
 
 ## Responsibility domains
 

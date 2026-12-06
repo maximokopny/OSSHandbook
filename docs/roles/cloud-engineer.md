@@ -34,7 +34,7 @@ See [Core Competencies](../career/core/index.md) for the full requirements. The 
 2. Manage infrastructure as code and image building ([Infrastructure as Code](#infrastructure-as-code)).
 3. Design and operate cloud networking and hybrid connectivity ([Cloud networking](#cloud-networking)).
 4. Run container orchestration on managed or self-managed clusters ([Container orchestration in the cloud](#container-orchestration-in-the-cloud)).
-5. Optimize cloud spend and right-size resources ([Cost and FinOps](#cost-and-finopps)).
+5. Optimize cloud spend and right-size resources ([Cost and FinOps](#cost-and-finops)).
 6. Plan and execute workload migrations to the cloud ([Migration](#migration)).
 
 ## Responsibility domains

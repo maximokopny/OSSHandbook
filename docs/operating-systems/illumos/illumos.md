@@ -1,6 +1,6 @@
 ---
 title: illumos
-parent: illumos
+parent: illumos family
 license: CDDL-1.0
 status: active
 repo: https://github.com/illumos/illumos-gate
