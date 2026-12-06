@@ -1,10 +1,20 @@
 import io
 import os
 import re
-import sys
 
 DOCS = 'docs'
 FRONT = re.compile(r'^---\s*$(.*?)^---\s*$', re.S | re.M)
+
+GROUPS = [
+    ('Platform', ['Operating Systems', 'Virtualization and Compute',
+                  'Containers and Runtimes', 'Cluster Orchestration']),
+    ('Infrastructure', ['Networking', 'Security', 'Storage']),
+    ('Data', ['Databases', 'Message Brokers']),
+    ('Build and Operate', ['Development', 'Infrastructure Automation',
+                           'Observability and Monitoring']),
+    ('Business', ['Communications', 'Engineering and Business Systems']),
+]
+GROUPED_PARENT = 'sections/tools/index.md'
 
 
 def meta(path):
@@ -82,7 +92,7 @@ def q(s):
     return "'" + str(s).replace("'", "''") + "'"
 
 
-lines = ['  - Home: index.md']
+lines = []
 visited = set()
 
 
@@ -92,19 +102,31 @@ def emit(page, depth):
     visited.add(page['path'])
     pad = ' ' * depth
     kids = sorted(children.get(page['path'], []), key=sort_key)
-    if kids:
-        lines.append(f"{pad}- {q(page['title'])}:")
-        lines.append(f"{pad}  - {q(page['path'])}")
+    if not kids:
+        lines.append(f"{pad}- {q(page['title'])}: {q(page['path'])}")
+        return
+    lines.append(f"{pad}- {q(page['title'])}:")
+    lines.append(f"{pad}  - {q(page['path'])}")
+    if page['path'] == GROUPED_PARENT:
+        grouped = set()
+        for name, members in GROUPS:
+            present = [k for k in kids if k['title'] in members]
+            if not present:
+                continue
+            lines.append(f"{pad}  - {q(name)}:")
+            for kid in present:
+                grouped.add(kid['path'])
+                emit(kid, depth + 4)
+        for kid in kids:
+            if kid['path'] not in grouped:
+                emit(kid, depth + 2)
+    else:
         for kid in kids:
             emit(kid, depth + 2)
-    else:
-        lines.append(f"{pad}- {q(page['title'])}: {q(page['path'])}")
 
 
-for page in sorted(roots, key=sort_key):
+for page in sorted([r for r in roots if r['title'] != 'Reference'], key=sort_key):
     emit(page, 2)
-
-orphans = [p['path'] for p in pages.values() if p['path'] != 'index.md' and p['path'] not in visited]
 
 config = '''site_name: OSS Handbook
 site_url: https://maximokopny.github.io/OSSHandbook/
@@ -115,6 +137,7 @@ exclude_docs: |
 theme:
   name: material
   language: en
+  custom_dir: overrides
   features:
     - navigation.indexes
     - navigation.top
@@ -137,9 +160,5 @@ nav:
 with io.open('mkdocs.yml', 'w', encoding='utf-8', newline='\n') as f:
     f.write(config)
 
-print('pages:', len(pages))
-print('roots:', len(roots))
 print('nav lines:', len(lines))
-print('orphans:', len(orphans))
-for o in orphans[:10]:
-    print('  ', o)
+print('top level:', [l for l in lines if l.startswith('  - ')])

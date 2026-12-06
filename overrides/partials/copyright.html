@@ -1,0 +1,24 @@
+{#-
+  Footer copyright block with links to the handbook maintenance pages.
+  Those pages are deliberately kept out of the main navigation.
+-#}
+<div class="md-copyright">
+  {% if config.copyright %}
+    <div class="md-copyright__highlight">
+      {{ config.copyright }}
+    </div>
+  {% endif %}
+  <div class="md-copyright__handbook">
+    Handbook maintenance:
+    <a href="{{ 'reference/sources/' | url }}">Sources and Licensing</a> ·
+    <a href="{{ 'reference/page-standards/' | url }}">Page Standards</a> ·
+    <a href="{{ 'reference/licence-backlog/' | url }}">Licence Backlog</a> ·
+    <a href="{{ 'reference/coverage/' | url }}">Coverage</a>
+  </div>
+  {% if not config.extra.generator == false %}
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  {% endif %}
+</div>
