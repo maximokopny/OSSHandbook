@@ -4,7 +4,7 @@
 
 ## Что вы должны построить
 
-Статическую wiki-энциклопедию на английском языке, собираемую Jekyll + Just the Docs, публикуемую на GitHub Pages. Структура — три класса: **Theory** (теория/концепции), **Tools** (энциклопедия ПО или тематических инструментов), **Practice** (практические руководства).
+Статическую wiki-энциклопедию на английском языке, собираемую MkDocs + Material for MkDocs, публикуемую на GitHub Pages через GitHub Actions. Структура — четыре класса: **Career** (навыки, роли, уровни), **Theory** (теория/концепции), **Practice** (практические руководства), **Tools** (энциклопедия ПО).
 
 ## Ключевые архитектурные решения (проверены на практике)
 
@@ -12,91 +12,125 @@
 
 ```
 <repo>/
-├── docs/                      <- GitHub Pages source (НЕ корень!)
-│   ├── _config.yml            <- конфиг для Pages (remote_theme)
-│   ├── _config_local.yml      <- локальный конфиг (theme)
-│   ├── Gemfile, Gemfile.lock  <- для локальной сборки
-│   ├── index.md               <- главная (title + layout: home + permalink: /)
+├── mkdocs.yml                 <- конфиг сборки (в КОРНЕ, не в docs/)
+├── docs/                      <- docs_dir, только контент
+│   ├── index.md               <- главная
 │   ├── sections/
-│   │   ├── theory.md          <- секция Theory (has_children: true)
-│   │   ├── tools.md           <- секция Tools
-│   │   └── practice.md        <- секция Practice
-│   ├── <domain-1>/
-│   │   ├── index.md           <- домен (parent: <Секция>, has_children: true)
-│   │   └── <category>/index.md <- категория (parent: <Домен>, grand_parent: <Секция>)
-│   └── guides/                <- практические руководства (или свои)
-├── README.md
-└── .gitignore
+│   │   ├── career/index.md    <- лендинг секции Career
+│   │   ├── theory/index.md    <- лендинг секции Theory
+│   │   ├── practice/index.md  <- лендинг секции Practice
+│   │   └── tools/index.md     <- лендинг секции Tools
+│   ├── <domain>/
+│   │   ├── index.md           <- домен (parent: <Секция>)
+│   │   └── <category>/index.md <- категория (parent: <Домен>)
+│   ├── guides/, roles/, learning-paths/
+│   └── stylesheets/extra.css
+├── overrides/partials/        <- правки темы (header, copyright)
+├── scripts/gen_nav.py         <- генератор навигации
+├── .github/workflows/pages.yml
+└── README.md
 ```
 
-**Критично:** GitHub Pages настроен на ветку `main` + папку `/docs`. Поэтому конфиг Jekyll обязан лежать в `docs/`, а не в корне репозитория.
+**Критично:** `mkdocs.yml` лежит в корне, в `docs/` нет ни одного конфига сборки. GitHub Pages публикуется из Actions-артефакта, а не «ветка + папка /docs» — иначе MkDocs-конфиг в корне просто проигнорируется.
 
-### Навигация Just the Docs (трёхуровневая)
+### Навигация: front matter → nav
 
-| Уровень | Front matter |
+Material for MkDocs строит меню из блока `nav:` в `mkdocs.yml`. Руками этот блок не правят: `scripts/gen_nav.py` собирает его из front matter страниц, поэтому единственный источник истины — метаданные.
+
+Как выглядит front matter:
+
+```yaml
+---
+title: Backend Developer
+parent: Learning Paths (what to study)
+nav_order: 1
+---
+```
+
+Правила:
+
+| Что | Как |
 |---|---|
-| Секция (Theory/Tools/Practice) | `title: Theory`, `nav_order: 1`, `has_children: true` |
-| Домен (родитель = секция) | `parent: <Секция>`, `title: <Домен>`, `nav_order: N`, `has_children: true` |
-| Категория (родитель = домен) | `parent: <Домен>`, `grand_parent: <Секция>`, `title: <Категория>` |
-| Программа/страница (родитель = категория) | `parent: <Категория>`, `title: <Имя>` |
+| Корень (секция) | `parent` не указывается, `nav_order` задаёт место в верхнем уровне |
+| Лендинг секции | `docs/sections/<секция>/index.md` с `has_children: true` — заголовок становится кликабельным, дубля «Theory → Theory» не возникает |
+| Вложенная страница | `parent:` — **точное** значение `title:` родителя, иначе страница выпадает из меню |
+| Самоссылка | `parent` не должен указывать на саму страницу (иначе рекурсия в генераторе) |
+| Порядок | `nav_order` по возрастанию, при равенстве — по алфавиту |
 
-Именно так Just the Docs строит выпадающее меню. Если у категории есть `parent` — всегда добавляйте и `grand_parent` (иначе она не отобразится под доменом).
+Глубина меню ограничена тремя уровнями. Если структура требует больше, regrouping делается категориями, а не вложенностью.
 
-### Конфигурация Jekyll
+Проверка после генерации: `python scripts/gen_nav.py` печатает число строк nav и верхний уровень — по ним видно, не съехала ли иерархия.
 
-**`docs/_config.yml`** (для GitHub Pages):
-
-```yaml
-remote_theme: just-the-docs/just-the-docs@v0.8.2
-title: <Название>
-description: <Описание>
-url: "https://<USER>.github.io"
-baseurl: "/<REPO-NAME>"
-permalink: pretty
-color_scheme: light
-nav_sort: case_insensitive
-back_to_top: true
-last_edit_timestamp: true
-
-defaults:
-  - scope:
-      path: ""
-    values:
-      layout: "default"
-
-just_the_docs:
-  navigation_depth: 4
-
-plugins:
-  - jekyll-remote-theme
-  - jekyll-seo-tag
-  - jekyll-sitemap
-  - jekyll-relative-links
-```
-
-**`docs/_config_local.yml`** (для локального просмотра):
+### Конфиг `mkdocs.yml`
 
 ```yaml
-theme: just-the-docs
+site_name: <Название>
+site_url: https://<USER>.github.io/<REPO-NAME>/
+docs_dir: docs
+theme:
+  name: material
+  language: en
+  custom_dir: overrides
+  features:
+    - navigation.indexes
+    - navigation.top
+    - navigation.tracking
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
 plugins:
-  - jekyll-seo-tag
-  - jekyll-sitemap
-  - jekyll-relative-links
-
-defaults:
-  - scope:
-      path: ""
-    values:
-      layout: "default"
+  - search
+extra_css:
+  - stylesheets/extra.css
+nav:
+  # генерируется scripts/gen_nav.py — не редактировать вручную
 ```
 
-Локальный сервер запускается так:
+`site_url` обязателен и должен содержать имя репозитория: на project-pages сайт живёт по пути `/<REPO-NAME>/`, и без него ломаются ссылки и статика. Папка `site/` (результат сборки) — в `.gitignore`.
 
-```bash
-bundle exec jekyll serve --source docs --destination docs/_site --config docs/_config.yml,docs/_config_local.yml
+### Workflow публикации `.github/workflows/pages.yml`
+
+```yaml
+name: pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - run: pip install mkdocs-material
+      - run: mkdocs build
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
 ```
-
-URL: `http://127.0.0.1:4000/<REPO-NAME>/`
 
 ### ⚠️ Кодировка файлов — самое важное правило
 
@@ -120,16 +154,24 @@ $text = [System.Text.Encoding]::UTF8.GetString([System.IO.File]::ReadAllBytes($p
 
 ## Стандартный рабочий процесс
 
-1. **Создайте репозиторий** на GitHub (например `<REPO-NAME>`), в настройках включите Pages: ветка `main`, папка `/docs`.
-2. **Инициализируйте структуру**: папки доменов по TOC, секции, index.md.
-3. **Настройте `docs/_config.yml`** по шаблону выше.
-4. **Наполняйте контент** по тематической инструкции.
-5. **Проверяйте локально**: `bundle exec jekyll build --source docs --destination docs/_site --config docs/_config.yml,docs/_config_local.yml` + запросы к `http://127.0.0.1:4000/...`.
+1. **Создайте репозиторий** на GitHub и сразу включите Pages: `Settings → Pages → Build and deployment → Source = GitHub Actions`. Вариант «Deploy from a branch» для этой сборки не подходит.
+2. **Инициализируйте структуру**: папки доменов по TOC, `index.md` секций, главная.
+3. **Положите в корень `mkdocs.yml`** и `scripts/gen_nav.py` (взять из OSSHandbook), соберите пустой nav.
+4. **Наполняйте контент** по тематической инструкции, заполняя `title` / `parent` / `nav_order` в каждой странице.
+5. **Проверяйте локально**:
+   ```bash
+   pip install mkdocs-material
+   python scripts/gen_nav.py
+   mkdocs serve
+   ```
+   URL: `http://127.0.0.1:8000/`
 6. **Проверяйте целостность** (обязательный чек-лист перед push):
-   - Все относительные .md-ссылки существуют (прогнать сканер).
-   - Каждый `parent:` в front matter имеет страницу с таким `title:`.
-   - Всё в UTF-8, нет битых фрагментов (см. правило выше).
-   - `bundle exec jekyll build` завершается без ошибок; сайт рендерится с темой (ищите `site-nav` и `just-the-docs` в HTML).
+   - `mkdocs build --strict` завершается без ошибок и warning'ов о ссылках;
+   - все относительные `.md`-ссылки существуют (сканер битых ссылок в выводе сборки);
+   - каждый `parent:` в front matter имеет страницу с точно таким же `title:`;
+   - ни одна страница не имеет `parent`, указывающего на саму себя;
+   - всё в UTF-8, нет битых фрагментов (см. правило выше);
+   - число собранных страниц совпадает с числом `.md` в `docs/`.
 7. **Git-команды** (git для Windows уже установлен):
    ```bash
    git config user.name "Observant Jaguar"
@@ -141,6 +183,7 @@ $text = [System.Text.Encoding]::UTF8.GetString([System.IO.File]::ReadAllBytes($p
 
 ## Итоговая проверка на GitHub Pages
 
-- После push GitHub Pages пересоберёт сайт (1–3 минуты). URL: `https://<USER>.github.io/<REPO-NAME>/`.
+- После push workflow `pages` собирает сайт (1–2 минуты). URL: `https://<USER>.github.io/<REPO-NAME>/`.
 - Проверьте: главная рендерится с темой, навигация раскрывается (секции → домены → категории), ни одна страница не отдаёт 404.
 - Проверьте отсутствие битой кодировки на HTML-странице (поиск `�` или кириллических «РІ» в английском контенте).
+- Если деплой упал с ошибкой про Pages, почти всегда причина одна: Source в настройках Pages всё ещё «Deploy from a branch».
